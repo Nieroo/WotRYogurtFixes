@@ -421,5 +421,37 @@
             "Key": "1754ae70-4062-4433-be15-ee5411c8b90f",
             "Value": "You have learned the secrets of a new hex. You gain one additional witch hex. You must meet the prerequisites for this hex."
         },
+        {
+            "Key": "ExtraProphetOfPestilenceHexSelection_NAME",
+            "Value": "Extra Mutation (Prophet of Pestilence)"
+        },
+        {
+            "Key": "ExtraProphetOfPestilenceHexSelection_DESC",
+            "Value": "You have learned the secrets of a new mutation. You gain one additional prophet of pestilence mutation. You must meet the prerequisites for this mutation."
+        },
+        {
+            "Key": "PlagueHexIncreaseDamageStepFeature_UIText",
+            "Value": "Can be taken up to 4 times."
+        },
+        {
+            "Key": "b8cecb37-c5c8-43db-86c1-04223361d45e",
+            "Value": "Any {g|Encyclopedia:AbilityDamage}ability damage{/g} dealt by plague of Abaddon increases by one step:\n- {g|Encyclopedia:Dice}1d4{/g} becomes 1d6\n- 1d6 becomes 1d8\n- 1d8 becomes 1d10\n- and 1d10 becomes 1d12 (max)\nThis mutation can be taken up to 4 times."
+        },
+        {
+            "Key": "b5b1cfa4-86f3-41f0-b09b-f9ae99f457cf",
+            "Value": "The prophet of pestilence releases a disease agent that invades her opponent. The target must succeed at a {g|Encyclopedia:Saving_Throw}Fortitude save{/g} or become infected with the plague of Abaddon suffering from its mutations each round. The plague lasts for a number of {g|Encyclopedia:Combat_Round}rounds{/g} equal to the shaman's level or until the target succeeds at a Fortitude save. Targets become immune to plague of Abaddon for 24 hours if they have been infected by it once. This is a disease effect."
+        },
+        {
+            "Key": "42804e7a-2b30-4a44-8782-16063c05ea5c",
+            "Value": "When a creature becomes infected with plague of Abaddon, all other enemies of the plague prophet within 10 feet of the infected creature must succeed at a {g|Encyclopedia:Saving_Throw}Fortitude saving throw{/g} or be affected by the hex."
+        },
+        {
+            "Key": "30184ee5-8456-448b-a0f6-9a71dbcfd836",
+            "Value": "Creatures affected by plague of Abaddon take an additional 2 points of {g|Encyclopedia:Strength}Strength{/g} {g|Encyclopedia:AbilityDamage}damage{/g}, and an additional -5 {g|Encyclopedia:Penalty}penalty{/g} to {g|Encyclopedia:Speed}speed{/g}."
+        },
+        {
+            "Key": "154599ca-e837-4a92-b48e-fa8345287a7c",
+            "Value": "A creature affected by plague of Abaddon is rendered sluggish, gaining a -2 {g|Encyclopedia:Penalty}penalty{/g} to:\n- {g|Encyclopedia:Saving_Throw}Reflex saving throws{/g}\n- {g|Encyclopedia:Attack}attack rolls{/g} and {g|Encyclopedia:Damage}damage rolls{/g} with melee weapons, if such weapons can benefit from the Weapon Finesse feat\n- {g|Encyclopedia:Check}checks{/g} of {g|Encyclopedia:Dexterity}Dexterity{/g} and Dexterity-based {g|Encyclopedia:Skills}skills{/g}\n- as well as {g|Encyclopedia:Armor_Class}AC{/g} and {g|Encyclopedia:Initiative}initiative rolls{/g}."
+        },
     ],
 }

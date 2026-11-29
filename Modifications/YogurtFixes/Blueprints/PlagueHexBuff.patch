@@ -1,0 +1,240 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {
+            "Activated": {
+                "Actions": [
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {},
+                    {
+                        // 12
+                        "IfTrue": {
+                            // PlagueHexPhysicalWeakenedFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_4e42460798665fd4cb9173ffa7ada323", // Sickened
+                                    "NotLinkToAreaEffect": true,
+                                },
+                                {
+                                    //"m_Buff": "!bp_e6f2fc5d73d88064583cb828801212f4", // Fatigued
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                    {
+                        // 13
+                        "IfTrue": {
+                            // PlagueHexPhysicalImpairedFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_46d1b9cc3d0fd36469a471b047d773a2", // Exhausted
+                                    "NotLinkToAreaEffect": true,
+                                },
+                                {
+                                    //"m_Buff": "!bp_d2dce1b93a36441f917e93d188915cc9", // PlagueHexPhysicalImpairedBuff
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                    {
+                        // 14
+                        "IfTrue": {
+                            // PlagueHexPhysicalStaggeredFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_df3950af5a783bd4d91ab73eb8fa0fd3", // Staggered
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                    {
+                        // 15
+                        "IfTrue": {
+                            // PlagueHexDexterityImpairedFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_eb94fbe1ae5044ca95495bd83a7071ed", // PlagueHexDexterityImpairedBuff
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                    {
+                        // 16
+                        "IfTrue": {
+                            // PlagueHexConstitutionImpairedFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_76772cd4bdbb4031972c417a50ab30d7", // PlagueHexConstitutionDamagefromDiseasesBuff
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                    {
+                        // 17
+                        "IfTrue": {
+                            // PlagueHexMentalWeakenedFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_25ec6cb6ab1845c48a95f9c20b034220", // Shaken
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                    {
+                        // 18
+                        "IfTrue": {
+                            // PlagueHexMentalBefuddledFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_bbbb5ffe82374034bb3045997774c3ff", // PlagueHexMentalBefuddledBuff
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                    {
+                        // 19
+                        "IfTrue": {
+                            // PlagueHexDexterityWeakenedFeature
+                            "Actions": [
+                                {
+                                    // "m_Buff": "!bp_1e0f68a5885249ebaaf2416bf5a3d794", // PlagueHexDexterityWeakenedBuff
+                                    "NotLinkToAreaEffect": true,
+                                },
+                            ],
+                        },
+                    },
+                ],
+            },
+            "NewRound": {
+                "Actions": [
+                    {
+                        "Actions": {
+                            "Actions": [
+                                {
+                                    "Failed": {
+                                        "Actions": [
+                                            {},
+                                            {},
+                                            {},
+                                            {},
+                                            {},
+                                            {},
+                                            {},
+                                            {
+                                                // 7
+                                                "IfTrue": {
+                                                    // PlagueHexPhysicalWeakenedFeature
+                                                    "Actions": [
+                                                        {
+                                                            // "m_Buff": "!bp_4e42460798665fd4cb9173ffa7ada323", // Sickened
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                        {
+                                                            //"m_Buff": "!bp_e6f2fc5d73d88064583cb828801212f4", // Fatigued
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                    ],
+                                                },
+                                            },
+                                            {
+                                                // 8
+                                                "IfTrue": {
+                                                    // PlagueHexPhysicalImpairedFeature
+                                                    "Actions": [
+                                                        {
+                                                            // "m_Buff": "!bp_46d1b9cc3d0fd36469a471b047d773a2", // Exhausted
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                        {
+                                                            //"m_Buff": "!bp_d2dce1b93a36441f917e93d188915cc9", // PlagueHexPhysicalImpairedBuff
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                    ],
+                                                },
+                                            },
+                                            {
+                                                // 9
+                                                "IfTrue": {
+                                                    // PlagueHexPhysicalStaggeredFeature
+                                                    "Actions": [
+                                                        {
+                                                            // "m_Buff": "!bp_df3950af5a783bd4d91ab73eb8fa0fd3", // Staggered
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                    ],
+                                                },
+                                            },
+                                            {
+                                                // 10
+                                                "IfTrue": {
+                                                    // PlagueHexDexterityImpairedFeature
+                                                    "Actions": [
+                                                        {
+                                                            // "m_Buff": "!bp_eb94fbe1ae5044ca95495bd83a7071ed", // PlagueHexDexterityImpairedBuff
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                    ],
+                                                },
+                                            },
+                                            {
+                                                // 11
+                                                "IfTrue": {
+                                                    // PlagueHexConstitutionWeakenedFeature
+                                                    "Actions": [
+                                                        {
+                                                            // "m_Buff": "!bp_76772cd4bdbb4031972c417a50ab30d7", // PlagueHexConstitutionDamagefromDiseasesBuff
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                    ],
+                                                },
+                                            },
+                                            {
+                                                // 12
+                                                "IfTrue": {
+                                                    // PlagueHexMentalWeakenedFeature
+                                                    "Actions": [
+                                                        {
+                                                            // "m_Buff": "!bp_25ec6cb6ab1845c48a95f9c20b034220", // Shaken
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                    ],
+                                                },
+                                            },
+                                        ],
+                                    },
+                                },
+                            ],
+                        },
+                    },
+                ],
+            },
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+    ],
+    "m_Description": {
+        "m_Key": "b5b1cfa4-86f3-41f0-b09b-f9ae99f457cf",
+    },
+}

@@ -1,0 +1,51 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {
+            "$type": "04ad178079d55944f84f43d4d1725933, PrerequisiteCondition",
+            "m_Flags": 0,
+            "name": "$PrerequisiteCondition$242fad11-e3b6-4603-96e0-082e7212e29e",
+            "Group": "All",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "Condition": {
+                "$type": "1d392c8d9feed78408fbcb18f9468fb9, OrAndLogic",
+                "name": "$OrAndLogic$356bd52e-d235-4dde-968d-b2da87383977",
+                "Not": false,
+                "Comment": "",
+                "ConditionsChecker": {
+                    "Operation": "And",
+                    "Conditions": [
+                        {
+                            "$type": "6c00fcc900e9e82499d86ef9e35ea70d, ContextConditionBuffRank",
+                            "name": "$ContextConditionBuffRank$1dac4379-c35b-45a3-b1fb-51639b354b0f",
+                            "Not": true,
+                            "UseFactInsteadBuff": true,
+                            "Fact": "!bp_505648df95f5489fa13ddbd1af9473fd", // PlagueHexIncreaseDamageStepFeature
+                            "Buff": null,
+                            "RankValue": {
+                                "ValueType": "Simple",
+                                "Value": 4,
+                                "ValueRank": "Default",
+                                "ValueShared": "Damage",
+                                "Property": "None",
+                                "m_CustomProperty": null,
+                                "m_AbilityParameter": "Level",
+                                "PropertyName": "Value1",
+                            },
+                        },
+                    ],
+                },
+            },
+            "UIText": {
+                "m_Key": "PlagueHexIncreaseDamageStepFeature_UIText",
+                "m_OwnerString": "",
+                "m_OwnerPropertyPath": "",
+                "m_JsonPath": "",
+                "Shared": null,
+            },
+        },
+    ],
+}

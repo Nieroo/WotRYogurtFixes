@@ -1,0 +1,5 @@
+{
+    "IsPrerequisiteFor": [
+        "!bp_ab86cc2e2c8f4fb28950e1eb1a9217fc", // custom (ExtraProphetOfPestilenceHexSelection.jbp)
+    ],
+}

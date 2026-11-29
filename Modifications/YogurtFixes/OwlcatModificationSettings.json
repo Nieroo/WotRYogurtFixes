@@ -1428,6 +1428,42 @@
         {
             "Guid": "b6054088b4ab4be286724127cbf48b35",
             "Filename": "ExtraWitchHexSelection.patch"
+        },
+        {
+            "Guid": "68db664d2b5046eab2e6fd267f5d017d",
+            "Filename": "PlagueHexSelection.patch"
+        },
+        {
+            "Guid": "247a4068296e8be42890143f451b4b45",
+            "Filename": "BasicFeatSelection.patch"
+        },
+        {
+            "Guid": "e10c4f18a6c8b4342afe6954bde0587b",
+            "Filename": "ExtraFeatMythicFeat.patch"
+        },
+        {
+            "Guid": "a21acdafc0169f5488a9bd3256e2e65b",
+            "Filename": "DragonLevel2FeatSelection.patch"
+        },
+        {
+            "Guid": "505648df95f5489fa13ddbd1af9473fd",
+            "Filename": "PlagueHexIncreaseDamageStepFeature.patch"
+        },
+        {
+            "Guid": "97345eb635074d8f9ba07433cae0ed36",
+            "Filename": "PlagueHexBuff.patch"
+        },
+        {
+            "Guid": "c5b69274980942beaaa4c27fa98d5f0f",
+            "Filename": "MutatingStrainFeature.patch"
+        },
+        {
+            "Guid": "4b824c7f89854c1d84d27797167fff64",
+            "Filename": "PlagueHexAreaEffect.patch"
+        },
+        {
+            "Guid": "d2dce1b93a36441f917e93d188915cc9",
+            "Filename": "PlagueHexPhysicalImpairedBuff.patch"
         }
     ]
 }

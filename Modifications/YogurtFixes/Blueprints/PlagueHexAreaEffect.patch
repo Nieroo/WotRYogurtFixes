@@ -1,0 +1,41 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "_#NullMergeSettings": "Merge",
+    "Components": [
+        {
+            "UnitEnter": {
+                "Actions": [
+                    {
+                        "IfFalse": {
+                            "Actions": [
+                                {
+                                    "Actions": {
+                                        "Actions": [
+                                            {
+                                                "Failed": {
+                                                    "Actions": [
+                                                        {
+                                                            "m_Buff": null, // Peasant Railgun :D
+                                                        },
+                                                        {
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                        {
+                                                            "NotLinkToAreaEffect": true,
+                                                        },
+                                                    ],
+                                                },
+                                            },
+                                        ],
+                                    },
+                                },
+                            ],
+                        },
+                    },
+                ],
+            },
+        },
+        {},
+    ],
+    "m_TargetType": "Enemy",
+}
