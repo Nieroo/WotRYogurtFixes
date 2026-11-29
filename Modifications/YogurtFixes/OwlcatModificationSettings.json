@@ -1464,6 +1464,10 @@
         {
             "Guid": "d2dce1b93a36441f917e93d188915cc9",
             "Filename": "PlagueHexPhysicalImpairedBuff.patch"
+        },
+        {
+            "Guid": "2faa80662a56ab644aec2f875a68597f",
+            "Filename": "SecondSpirit.patch"
         }
     ]
 }

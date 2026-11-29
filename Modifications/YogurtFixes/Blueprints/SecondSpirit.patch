@@ -1,0 +1,22 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {
+            "Condition": {
+                "ConditionsChecker": {
+                    "Conditions": [
+                        {},
+                        {},
+                        {
+                            "$type": "9706de75454abeb48bd4cfa7f526a1c2, ContextConditionHasFact",
+                            "name": "$ContextConditionHasFact$b18c99b2-783d-4241-afb1-aec1cbbf307c",
+                            "Not": false,
+                            "m_Fact": "!bp_26e81d83d13dbf6448b10019c802612d", // ShamanBattleSpiritProgression
+                        },
+                    ],
+                },
+            },
+        },
+    ],
+}
