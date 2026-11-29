@@ -453,5 +453,21 @@
             "Key": "154599ca-e837-4a92-b48e-fa8345287a7c",
             "Value": "A creature affected by plague of Abaddon is rendered sluggish, gaining a -2 {g|Encyclopedia:Penalty}penalty{/g} to:\n- {g|Encyclopedia:Saving_Throw}Reflex saving throws{/g}\n- {g|Encyclopedia:Attack}attack rolls{/g} and {g|Encyclopedia:Damage}damage rolls{/g} with melee weapons, if such weapons can benefit from the Weapon Finesse feat\n- {g|Encyclopedia:Check}checks{/g} of {g|Encyclopedia:Dexterity}Dexterity{/g} and Dexterity-based {g|Encyclopedia:Skills}skills{/g}\n- as well as {g|Encyclopedia:Armor_Class}AC{/g} and {g|Encyclopedia:Initiative}initiative rolls{/g}."
         },
+        {
+            "Key": "ExtraFeyTrickSelection_NAME",
+            "Value": "Extra Fey Trick (Sylvan Trickster)"
+        },
+        {
+            "Key": "ExtraFeyTrickSelection_DESC",
+            "Value": "You have learned the secrets of a new fey trick. You gain one additional sylvan trickster fey trick. You must meet the prerequisites for this fey trick."
+        },
+        {
+            "Key": "ExtraHexArcanaSelection_NAME",
+            "Value": "Extra Hex Arcana (Hexcrafter)"
+        },
+        {
+            "Key": "ExtraHexArcanaSelection_DESC",
+            "Value": "You have learned the secrets of a new hex arcana. You gain one additional hexcrafter hex arcana. You must meet the prerequisites for this hex arcana."
+        },
     ],
 }
