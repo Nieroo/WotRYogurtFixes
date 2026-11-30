@@ -1488,6 +1488,14 @@
         {
             "Guid": "53f7237f5b1447bb851ba68045a00e41",
             "Filename": "ExtraSlayerTalentSelection.patch"
+        },
+        {
+            "Guid": "b8bf3d5023f2d8c428fdf6438cecaea7",
+            "Filename": "ArcanistExploitSelection.patch"
+        },
+        {
+            "Guid": "2ba8a0040e0149e9ae9bfcb01a8ff01d",
+            "Filename": "ExploiterExploitSelection.patch"
         }
     ]
 }
