@@ -1,37 +1,102 @@
 {
-    "Components": [
+    "_#Entries": [
         {
-            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
-            "m_Flags": 0,
-            "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
-            "Group": "Any",
-            "CheckInProgression": false,
-            "HideInUI": false,
-            "IsFeatureSelectionWhiteList": false,
-            "m_Feature": "!bp_4223fe18c75d4d14787af196a04e14e7" // ShamanHexSelection
+            "Components": [
+                {
+                    "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                    "m_Flags": 0,
+                    "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
+                    "Group": "Any",
+                    "CheckInProgression": false,
+                    "HideInUI": false,
+                    "IsFeatureSelectionWhiteList": false,
+                    "m_Feature": "!bp_4223fe18c75d4d14787af196a04e14e7" // ShamanHexSelection
+                },
+                {
+                    "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                    "m_Flags": 0,
+                    "name": "$PrerequisiteFeature$a59ac0bb-ce7a-4102-9bb5-22ec732d66c4",
+                    "Group": "Any",
+                    "CheckInProgression": false,
+                    "HideInUI": false,
+                    "IsFeatureSelectionWhiteList": false,
+                    "m_Feature": "!bp_4e760c5034fafb2438993d8a192150b9", // WinterWitchShamanHexSelection
+                },
+                {
+                    "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                    "m_Flags": 0,
+                    "name": "$PrerequisiteFeature$892bfb9a-a52c-426c-b71a-3361493b2cab",
+                    "Group": "Any",
+                    "CheckInProgression": false,
+                    "HideInUI": false,
+                    "IsFeatureSelectionWhiteList": false,
+                    "m_Feature": "!bp_68db664d2b5046eab2e6fd267f5d017d", // PlagueHexSelection
+                },
+                {
+                    "$type": "5dab8bb92b6ed244196ee61121023e5c, DlcCondition",
+                    "m_Flags": 0,
+                    "name": "$DlcCondition$72494d74-eadc-435e-a009-4e2d3e1415f4",
+                    "m_DlcReward": "!bp_1c893fd3059d4b09bd37d089aff7866e", // Dlc5RewardCampaign
+                    "m_HideInstead": false,
+                },
+                {
+                    "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+                    "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+                    "FeatureTags": "ClassSpecific",
+                },
+            ],
+            "Ranks": 20,
         },
         {
-            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
-            "m_Flags": 0,
-            "name": "$PrerequisiteFeature$a59ac0bb-ce7a-4102-9bb5-22ec732d66c4",
-            "Group": "Any",
-            "CheckInProgression": false,
-            "HideInUI": false,
-            "IsFeatureSelectionWhiteList": false,
-            "m_Feature": "!bp_4e760c5034fafb2438993d8a192150b9", // WinterWitchShamanHexSelection
-        },
-        {
-            "$type": "5dab8bb92b6ed244196ee61121023e5c, DlcCondition",
-            "m_Flags": 0,
-            "name": "$DlcCondition$72494d74-eadc-435e-a009-4e2d3e1415f4",
-            "m_DlcReward": "!bp_1c893fd3059d4b09bd37d089aff7866e", // Dlc5RewardCampaign
-            "m_HideInstead": false,
-        },
-        {
-            "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
-            "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
-            "FeatureTags": "ClassSpecific",
+            "_#ArrayMergeSettings": "Union",
+            /**
+                "!bp_ed39cb73232b4473934fe932bd7c0d58", // PlagueHexStrengthDamageFeature
+                "!bp_12426fc8134046a9b92e584af950d7fd", // PlagueHexDexterityDamageFeature
+                "!bp_bee6b9ab7b8d433bb438b616ad5476b4", // PlagueHexConstitutionDamageFeature
+                "!bp_b9d4e9b01e744253a9e484994c86dedd", // PlagueHexIntelligenceDamageFeature
+                "!bp_1d33ad4b5ff64e5786d6c8f28742ca2a", // PlagueHexWisdomDamageFeature
+                "!bp_9213e20f726e4785bd42f1e3d7acc703", // PlagueHexCharismaDamageFeature
+                "!bp_738a731ca6be428c9d49f0335da36312", // PlagueHexAreaFeature
+                "!bp_c0e30cfef3994c7e992dd8146139868f", // PlagueHexIncreaseDamageDiceFeature
+                "!bp_505648df95f5489fa13ddbd1af9473fd", // PlagueHexIncreaseDamageStepFeature
+                "!bp_a9184917ef1c4b358ba03da5f6b03931", // PlagueHexNegativeLevelFeature
+                "!bp_9fa32da6d8dd4d618da704bbbd020506", // PlagueHexPhysicalWeakenedFeature
+                "!bp_811e379c217b4caa9b229fed765c977d", // PlagueHexPhysicalImpairedFeature
+                "!bp_d21a465f09454de5ad8515847c83fbaa", // PlagueHexPhysicalStaggeredFeature
+                "!bp_c6c6c70d65e94606932f13904dddec41", // PlagueHexStrengthWeakenedFeature
+                "!bp_a24615f1002f4dd78cc1ae8bc4087a45", // PlagueHexStrengthImpairedFeature
+                "!bp_3cd072db976f468b85de017dd3c832be", // PlagueHexDexterityWeakenedFeature
+                "!bp_4a590791161145de8cf8d27cdefb8705", // PlagueHexDexterityImpairedFeature
+                "!bp_04606edc79f44ce591acd22a5783dbd3", // PlagueHexConstitutionWeakenedFeature
+                "!bp_ffca115b5870415db2ac83f7a4f5f26f", // PlagueHexConstitutionImpairedFeature
+                "!bp_204e7b65a5bc4ec4ba9714ae4d5216c8", // PlagueHexMentalWeakenedFeature
+                "!bp_046b40d2d753429991d60495386d9d9d", // PlagueHexMentalImpairedFeature
+                "!bp_c49f6f28f7e44b45b954784cbe7be738", // PlagueHexMentalBefuddledFeature
+            */
+            "m_AllFeatures": [
+                "!bp_ed39cb73232b4473934fe932bd7c0d58",
+                "!bp_12426fc8134046a9b92e584af950d7fd",
+                "!bp_bee6b9ab7b8d433bb438b616ad5476b4",
+                "!bp_b9d4e9b01e744253a9e484994c86dedd",
+                "!bp_1d33ad4b5ff64e5786d6c8f28742ca2a",
+                "!bp_9213e20f726e4785bd42f1e3d7acc703",
+                "!bp_738a731ca6be428c9d49f0335da36312",
+                "!bp_c0e30cfef3994c7e992dd8146139868f",
+                "!bp_505648df95f5489fa13ddbd1af9473fd",
+                "!bp_a9184917ef1c4b358ba03da5f6b03931",
+                "!bp_9fa32da6d8dd4d618da704bbbd020506",
+                "!bp_811e379c217b4caa9b229fed765c977d",
+                "!bp_d21a465f09454de5ad8515847c83fbaa",
+                "!bp_c6c6c70d65e94606932f13904dddec41",
+                "!bp_a24615f1002f4dd78cc1ae8bc4087a45",
+                "!bp_3cd072db976f468b85de017dd3c832be",
+                "!bp_4a590791161145de8cf8d27cdefb8705",
+                "!bp_04606edc79f44ce591acd22a5783dbd3",
+                "!bp_ffca115b5870415db2ac83f7a4f5f26f",
+                "!bp_204e7b65a5bc4ec4ba9714ae4d5216c8",
+                "!bp_046b40d2d753429991d60495386d9d9d",
+                "!bp_c49f6f28f7e44b45b954784cbe7be738",
+            ],
         },
     ],
-    "Ranks": 20,
 }

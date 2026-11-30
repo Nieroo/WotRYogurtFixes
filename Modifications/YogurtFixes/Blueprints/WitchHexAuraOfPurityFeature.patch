@@ -1,0 +1,42 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {},
+        {
+            "$type": "fb876f3084f01754db3a4acbbb328a89, PrerequisiteClassLevel",
+            "m_Flags": 0,
+            "name": "$PrerequisiteClassLevel$b7455422-a466-44dc-8aa3-c347aef9700a",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "m_CharacterClass": "!bp_1b9873f1e7bfe5449bc84d03e9c8e3cc", // WitchClass
+            "Level": 1,
+            "Not": false,
+        },
+        {
+            "$type": "682c71964f9bf3d4d97232b9016eafc8, PrerequisiteArchetypeLevel",
+            "m_Flags": 0,
+            "name": "$PrerequisiteArchetypeLevel$3fe002df-88a4-4b12-8947-cbb9b20329bc",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "m_CharacterClass": "!bp_299aa766dee3cbf4790da4efb8c72484", // RogueClass
+            "m_Archetype": "!bp_490394869f666c141bf8647b1a365220", // SylvanTricksterArchetype
+            "Level": 2,
+        },
+        {
+            "$type": "682c71964f9bf3d4d97232b9016eafc8, PrerequisiteArchetypeLevel",
+            "m_Flags": 0,
+            "name": "$PrerequisiteArchetypeLevel$3f3c58ae-466a-46a0-bca2-c3026589c1e9",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "m_CharacterClass": "!bp_45a4607686d96a1498891b3286121780", // MagusClass
+            "m_Archetype": "!bp_79ccf7a306a5d5547bebd97299f6fc89", // HexcrafterArchetype
+            "Level": 4,
+        },
+    ],
+}

@@ -1,8 +1,0 @@
-{
-    "_#ArrayMergeSettings": "Union",
-    "m_AllFeatures": [
-        "!bp_ab86cc2e2c8f4fb28950e1eb1a9217fc", // custom (ExtraProphetOfPestilenceHexSelection.jbp)
-        "!bp_56aa2fb685384862a5d6440e64bb6fcd", // custom (ExtraFeyTrickSelection.jbp)
-        "!bp_0a1550571918441a8c41f74f76c98818", // custom (ExtraHexArcanaSelection.jbp)
-    ],
-}
