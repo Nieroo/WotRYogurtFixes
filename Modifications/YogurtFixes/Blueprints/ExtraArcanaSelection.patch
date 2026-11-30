@@ -1,47 +1,60 @@
 {
-    "Components": [
+    "_#Entries": [
         {
-            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
-            "m_Flags": 0,
-            "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
-            "Group": "Any",
-            "CheckInProgression": false,
-            "HideInUI": false,
-            "IsFeatureSelectionWhiteList": false,
-            "m_Feature": "!bp_e9dc4dfc73eaaf94aae27e0ed6cc9ada", // MagusArcanaSelection
+            "Components": [
+                {
+                    "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                    "m_Flags": 0,
+                    "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
+                    "Group": "Any",
+                    "CheckInProgression": false,
+                    "HideInUI": false,
+                    "IsFeatureSelectionWhiteList": false,
+                    "m_Feature": "!bp_e9dc4dfc73eaaf94aae27e0ed6cc9ada", // MagusArcanaSelection
+                },
+                {
+                    "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                    "m_Flags": 0,
+                    "name": "$PrerequisiteFeature$3773624b-3b2d-4668-b28c-fb51d21e45fd",
+                    "Group": "Any",
+                    "CheckInProgression": false,
+                    "HideInUI": false,
+                    "IsFeatureSelectionWhiteList": false,
+                    "m_Feature": "!bp_ad6b9cecb5286d841a66e23cea3ef7bf", // HexcrafterMagusHexArcanaSelection
+                },
+                {
+                    "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                    "m_Flags": 0,
+                    "name": "$PrerequisiteFeature$1ba2455e-2f4d-433c-86b2-abc27352ca1f",
+                    "Group": "Any",
+                    "CheckInProgression": false,
+                    "HideInUI": false,
+                    "IsFeatureSelectionWhiteList": false,
+                    "m_Feature": "!bp_d4b54d9db4932454ab2899f931c2042c", // EldritchMagusArcanaSelection
+                },
+                {
+                    "$type": "5dab8bb92b6ed244196ee61121023e5c, DlcCondition",
+                    "m_Flags": 0,
+                    "name": "$DlcCondition$a65e953c-dfa2-4bdc-b5c7-728e3386fc48",
+                    "m_DlcReward": "!bp_1c893fd3059d4b09bd37d089aff7866e", // Dlc5RewardCampaign
+                    "m_HideInstead": false,
+                },
+                {
+                    "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+                    "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+                    "FeatureTags": "ClassSpecific",
+                },
+            ],
+            "Ranks": 20,
         },
         {
-            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
-            "m_Flags": 0,
-            "name": "$PrerequisiteFeature$3773624b-3b2d-4668-b28c-fb51d21e45fd",
-            "Group": "Any",
-            "CheckInProgression": false,
-            "HideInUI": false,
-            "IsFeatureSelectionWhiteList": false,
-            "m_Feature": "!bp_ad6b9cecb5286d841a66e23cea3ef7bf", // HexcrafterMagusHexArcanaSelection
-        },
-        {
-            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
-            "m_Flags": 0,
-            "name": "$PrerequisiteFeature$1ba2455e-2f4d-433c-86b2-abc27352ca1f",
-            "Group": "Any",
-            "CheckInProgression": false,
-            "HideInUI": false,
-            "IsFeatureSelectionWhiteList": false,
-            "m_Feature": "!bp_d4b54d9db4932454ab2899f931c2042c", // EldritchMagusArcanaSelection
-        },
-        {
-            "$type": "5dab8bb92b6ed244196ee61121023e5c, DlcCondition",
-            "m_Flags": 0,
-            "name": "$DlcCondition$a65e953c-dfa2-4bdc-b5c7-728e3386fc48",
-            "m_DlcReward": "!bp_1c893fd3059d4b09bd37d089aff7866e", // Dlc5RewardCampaign
-            "m_HideInstead": false,
-        },
-        {
-            "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
-            "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
-            "FeatureTags": "ClassSpecific",
+            "_#ArrayMergeSettings": "Union",
+            /**
+                "!bp_0a1550571918441a8c41f74f76c98818", // custom (ExtraHexArcanaSelection.jbp)
+            */
+            "m_AllFeatures": [
+                "!bp_0a1550571918441a8c41f74f76c98818",
+            ],
         },
     ],
-    "Ranks": 20,
 }

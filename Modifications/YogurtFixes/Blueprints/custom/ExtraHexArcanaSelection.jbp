@@ -1,0 +1,125 @@
+{
+    "AssetId": "0a1550571918441a8c41f74f76c98818",
+    "Data": {
+        "$type": "ea44b1ffb0675104cb178df6459f3a21, BlueprintFeatureSelection",
+        "Components": [
+            {
+                "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                "m_Flags": 0,
+                "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
+                "Group": "Any",
+                "CheckInProgression": false,
+                "HideInUI": false,
+                "IsFeatureSelectionWhiteList": false,
+                "m_Feature": "!bp_a18b8c3d6251d8641a8094e5c2a7bc78", // HexcrafterMagusHexMagusSelection
+            },
+            {
+                "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+                "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+                "FeatureTags": "ClassSpecific",
+            },
+        ],
+        "Comment": "",
+        "m_AllowNonContextActions": false,
+        "m_DisplayName": {
+            "m_Key": "ExtraHexArcanaSelection_NAME",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Description": {
+            "m_Key": "ExtraHexArcanaSelection_DESC",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_DescriptionShort": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Icon": {
+            "guid": "2e66f42b6bb05f144ad8745b746c644f",
+            "fileid": 21300000,
+        },
+        "HideInUI": false,
+        "HideInCharacterSheetAndLevelUp": false,
+        "HideNotAvailibleInUI": false,
+        "Groups": [
+            "Feat",
+        ],
+        "Ranks": 20,
+        "ReapplyOnLevelUp": false,
+        "IsClassFeature": true,
+        "IsPrerequisiteFor": [],
+        "IgnorePrerequisites": false,
+        "ExceptWhiteListed": false,
+        "Obligatory": false,
+        "Mode": "Default",
+        "Group": "None",
+        "Group2": "None",
+        /**
+            //"!bp_b40316f05d4772e4894688e6743602bd", // HexChannelerChannelFeature
+            "!bp_876ad8aecd1098243bbfbbe04567d0d5", // WitchHexAnimalServantFeature
+            "!bp_b7cd7ba71151e354d9c8a1bff959d789", // WitchHexDeathCurseFeature
+            "!bp_5c7e243dde95aed4699e1b3492a73055", // WitchHexLayToRestFeature
+            "!bp_c7eb5151b6a670e47bf4713c0934e144", // WitchHexLifeGiverFeature
+            "!bp_3cdd3660fb69f3e4db0160fa97dfa85d", // WitchHexAmelioratingFeature
+            "!bp_3459664f16e56124f95ec4c9f9856d06", // WitchHexAuraOfPurityFeature
+            "!bp_36f2467103d4635459d412fb418276f4", // WitchHexCackleFeature
+            "!bp_a977bcfb36169d447914f084793cac2c", // WitchHexEvilEyeFeature
+            "!bp_0e4ebaf16c5958f4bbe6a8f50fe3afcd", // WitchHexFortuneFeature
+            "!bp_47b6e7bd155d2434ebde6ca21a61cf32", // WitchHexHealingFeature
+            "!bp_9af6dc2697c8ef24eab8ce1c697b05c4", // WitchHexIceplantFeature
+            "!bp_4e3dfdf000cc24d4fb96fd04e4e5cd0f", // WitchHexMisfortuneFeature
+            "!bp_6a9a6cd57f30ffb4784625742c2f1756", // WitchHexNailsFeature
+            "!bp_ddfc51eaa495acb40a01b92a2dd4ab73", // WitchHexProtectiveLuckFeature
+            "!bp_498d7668a6086454cb2def921b89bd8f", // WitchHexSlumberFeature
+            "!bp_e049c31708d932f4c8e7a366b1cd44a2", // WitchHexVulnerabilityCurseFeature
+            "!bp_4649c74487a4b7d499aed2c5b02ae89d", // WitchHexWardFeature
+            "!bp_de5f107ec5a340d4dbc333fd86a3cc06", // WitchHexAgonyFeature
+            "!bp_b8aab24af64e78a42970f476ecf86d4a", // WitchHexAnimalSkinFeature
+            "!bp_54b4c7e9280cd104b9569f5e420b9aa8", // WitchHexBeastsGiftFeature
+            "!bp_3d9c7a1ab0b57ab4d951c45f1f438136", // WitchHexDeliciousFrightFeature
+            "!bp_b26dea1fc351b3441a4706b10d250188", // WitchHexHoarfrostFeature
+            "!bp_cdd9fb3ef0ceb704bb453b2431a2b44b", // WitchHexMajorAmelioratingFeature
+            "!bp_be5eaf086444acf459d844ca6f44d1f6", // WitchHexMajorHealingFeature
+            "!bp_407955f228e0f7946827d17f94c66a75", // WitchHexRegenerativeSinewFeature
+            "!bp_0a31b4aba2b3bc24c85636cb8bdba1d9", // WitchHexRestlessSlumberFeature
+        */
+        "m_Features": [],
+        "m_AllFeatures": [
+            "!bp_876ad8aecd1098243bbfbbe04567d0d5",
+            "!bp_b7cd7ba71151e354d9c8a1bff959d789",
+            "!bp_5c7e243dde95aed4699e1b3492a73055",
+            "!bp_c7eb5151b6a670e47bf4713c0934e144",
+            "!bp_3cdd3660fb69f3e4db0160fa97dfa85d",
+            "!bp_3459664f16e56124f95ec4c9f9856d06",
+            "!bp_36f2467103d4635459d412fb418276f4",
+            "!bp_a977bcfb36169d447914f084793cac2c",
+            "!bp_0e4ebaf16c5958f4bbe6a8f50fe3afcd",
+            "!bp_47b6e7bd155d2434ebde6ca21a61cf32",
+            "!bp_9af6dc2697c8ef24eab8ce1c697b05c4",
+            "!bp_4e3dfdf000cc24d4fb96fd04e4e5cd0f",
+            "!bp_6a9a6cd57f30ffb4784625742c2f1756",
+            "!bp_ddfc51eaa495acb40a01b92a2dd4ab73",
+            "!bp_498d7668a6086454cb2def921b89bd8f",
+            "!bp_e049c31708d932f4c8e7a366b1cd44a2",
+            "!bp_4649c74487a4b7d499aed2c5b02ae89d",
+            "!bp_de5f107ec5a340d4dbc333fd86a3cc06",
+            "!bp_b8aab24af64e78a42970f476ecf86d4a",
+            "!bp_54b4c7e9280cd104b9569f5e420b9aa8",
+            "!bp_3d9c7a1ab0b57ab4d951c45f1f438136",
+            "!bp_b26dea1fc351b3441a4706b10d250188",
+            "!bp_cdd9fb3ef0ceb704bb453b2431a2b44b",
+            "!bp_be5eaf086444acf459d844ca6f44d1f6",
+            "!bp_407955f228e0f7946827d17f94c66a75",
+            "!bp_0a31b4aba2b3bc24c85636cb8bdba1d9",
+        ],
+        "ShowThisSelection": false,
+    },
+}
