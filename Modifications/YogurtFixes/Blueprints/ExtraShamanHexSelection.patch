@@ -27,5 +27,11 @@
             "m_DlcReward": "!bp_1c893fd3059d4b09bd37d089aff7866e", // Dlc5RewardCampaign
             "m_HideInstead": false,
         },
+        {
+            "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+            "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+            "FeatureTags": "ClassSpecific",
+        },
     ],
+    "Ranks": 20,
 }

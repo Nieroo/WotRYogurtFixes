@@ -13,6 +13,11 @@
                 "IsFeatureSelectionWhiteList": false,
                 "m_Feature": "!bp_290bbcc3c3bb92144b853fd8fb8ff452", // SylvanTricksterTalentSelection
             },
+            {
+                "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+                "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+                "FeatureTags": "ClassSpecific",
+            },
         ],
         "Comment": "",
         "m_AllowNonContextActions": false,
@@ -47,7 +52,7 @@
         "Groups": [
             "Feat",
         ],
-        "Ranks": 1,
+        "Ranks": 20,
         "ReapplyOnLevelUp": false,
         "IsClassFeature": true,
         "IsPrerequisiteFor": [],

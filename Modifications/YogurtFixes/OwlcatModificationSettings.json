@@ -1468,6 +1468,38 @@
         {
             "Guid": "2faa80662a56ab644aec2f875a68597f",
             "Filename": "SecondSpirit.patch"
+        },
+        {
+            "Guid": "00727883edf145e2a6bce9ad176ecfd8",
+            "Filename": "ExtraArcanaSelection.patch"
+        },
+        {
+            "Guid": "0a7065e13f4449fa81bfb33199bf7f6a",
+            "Filename": "ExtraArcanistExploitSelection.patch"
+        },
+        {
+            "Guid": "537965879fc24ad3948aaffa7a1a3a66",
+            "Filename": "ExtraDiscoverySelection.patch"
+        },
+        {
+            "Guid": "10287e7b8cee479e82ea88bd6d2d4dae",
+            "Filename": "ExtraVivsectionistDiscoverySelection.patch"
+        },
+        {
+            "Guid": "8a49abed5be9473da1e1fd1e2457562e",
+            "Filename": "ExtraMercySelection.patch"
+        },
+        {
+            "Guid": "0f73730cf1b44ee882671e55d5f6e471",
+            "Filename": "ExtraWildTalentSelection.patch"
+        },
+        {
+            "Guid": "14d9089df87a43b696fa9451ca2f0a12",
+            "Filename": "ExtraRogueTalentSelection.patch"
+        },
+        {
+            "Guid": "53f7237f5b1447bb851ba68045a00e41",
+            "Filename": "ExtraSlayerTalentSelection.patch"
         }
     ]
 }

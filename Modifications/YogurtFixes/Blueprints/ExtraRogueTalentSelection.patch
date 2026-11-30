@@ -1,0 +1,47 @@
+{
+    "Components": [
+        {
+            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+            "m_Flags": 0,
+            "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "m_Feature": "!bp_290bbcc3c3bb92144b853fd8fb8ff452", // SylvanTricksterTalentSelection
+        },
+        {
+            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+            "m_Flags": 0,
+            "name": "$PrerequisiteFeature$9e92607d-85f3-4b7c-a4d9-4249b36b1531",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "m_Feature": "!bp_1edbb68422c046f98a86f4726f6721b2", // DarkLurkerRogueTalentSelection
+        },
+        {
+            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+            "m_Flags": 0,
+            "name": "$PrerequisiteFeature$0db355bf-2d1b-499c-8461-48d07e363d6e",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "m_Feature": "!bp_c074a5d615200494b8f2a9c845799d93", // RogueTalentSelection
+        },
+        {
+            "$type": "5dab8bb92b6ed244196ee61121023e5c, DlcCondition",
+            "m_Flags": 0,
+            "name": "$DlcCondition$bf0310ea-82cb-4f2c-8b78-c2d4465b6ec5",
+            "m_DlcReward": "!bp_1c893fd3059d4b09bd37d089aff7866e", // Dlc5RewardCampaign
+            "m_HideInstead": false,
+        },
+        {
+            "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+            "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+            "FeatureTags": "ClassSpecific",
+        },
+    ],
+    "Ranks": 20,
+}

@@ -1,0 +1,37 @@
+{
+    "Components": [
+        {
+            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+            "m_Flags": 0,
+            "name": "$PrerequisiteFeature$0db355bf-2d1b-499c-8461-48d07e363d6e",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "m_Feature": "!bp_04430ad24988baa4daa0bcd4f1c7d118", // SlayerTalentSelection2
+        },
+        {
+            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+            "m_Flags": 0,
+            "name": "$PrerequisiteFeature$8485b0e0-6ca3-4411-a2fc-c728e0e4e01d",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "IsFeatureSelectionWhiteList": false,
+            "m_Feature": "!bp_db3767ba22ce84942af56525cb9f9ce6", // SanctifiedSlayerSlayerTalentFeature
+        },
+        {
+            "$type": "5dab8bb92b6ed244196ee61121023e5c, DlcCondition",
+            "m_Flags": 0,
+            "name": "$DlcCondition$364abe7c-17c2-4a68-92b3-268868fba60e",
+            "m_DlcReward": "!bp_1c893fd3059d4b09bd37d089aff7866e", // Dlc5RewardCampaign
+            "m_HideInstead": false,
+        },
+        {
+            "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+            "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+            "FeatureTags": "ClassSpecific",
+        },
+    ],
+    "Ranks": 20,
+}

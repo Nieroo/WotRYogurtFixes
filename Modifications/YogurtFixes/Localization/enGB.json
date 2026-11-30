@@ -415,11 +415,11 @@
         },
         {
             "Key": "d5855a1c-9762-45e4-8220-566f8f30c8a4",
-            "Value": "You have learned the secrets of a new hex. You gain one additional shaman hex. You must meet the prerequisites for this hex."
+            "Value": "You gain one additional shaman hex. You must meet the prerequisites for this hex."
         },
         {
             "Key": "1754ae70-4062-4433-be15-ee5411c8b90f",
-            "Value": "You have learned the secrets of a new hex. You gain one additional witch hex. You must meet the prerequisites for this hex."
+            "Value": "You gain one additional witch hex. You must meet the prerequisites for this hex."
         },
         {
             "Key": "ExtraProphetOfPestilenceHexSelection_NAME",
@@ -427,7 +427,7 @@
         },
         {
             "Key": "ExtraProphetOfPestilenceHexSelection_DESC",
-            "Value": "You have learned the secrets of a new mutation. You gain one additional prophet of pestilence mutation. You must meet the prerequisites for this mutation."
+            "Value": "You gain one additional mutation. You must meet the prerequisites for this mutation."
         },
         {
             "Key": "PlagueHexIncreaseDamageStepFeature_UIText",
@@ -459,7 +459,7 @@
         },
         {
             "Key": "ExtraFeyTrickSelection_DESC",
-            "Value": "You have learned the secrets of a new fey trick. You gain one additional sylvan trickster fey trick. You must meet the prerequisites for this fey trick."
+            "Value": "You gain one additional fey trick. You must meet the prerequisites for this fey trick."
         },
         {
             "Key": "ExtraHexArcanaSelection_NAME",
@@ -467,7 +467,39 @@
         },
         {
             "Key": "ExtraHexArcanaSelection_DESC",
-            "Value": "You have learned the secrets of a new hex arcana. You gain one additional hexcrafter hex arcana. You must meet the prerequisites for this hex arcana."
+            "Value": "You gain one additional hex arcana. You must meet the prerequisites for this hex arcana."
+        },
+        {
+            "Key": "7b9fcb92-3a0b-4ff7-874e-d6b72276045c",
+            "Value": "You have unlocked the secret of a new magus arcana. You gain one additional magus arcana. You must meet the prerequisites for this magus arcana."
+        },
+        {
+            "Key": "008f666f-2c69-402b-9712-ef3ef11cf001",
+            "Value": "Your repertoire of arcanist exploits expands. You gain one additional arcanist exploit. You must meet the prerequisites for this arcanist exploit."
+        },
+        {
+            "Key": "97e0dd2a-2fa6-4129-a18a-ce6a6e4ede34",
+            "Value": "You have made a new alchemical discovery. You gain one additional discovery. You must meet the prerequisites for this discovery."
+        },
+        {
+            "Key": "ce52bc09-e305-4fb7-9964-0e3caf4a1fc1",
+            "Value": "You have made a new medical discovery. You gain one additional discovery. You must meet the prerequisites for this discovery."
+        },
+        {
+            "Key": "a0ea323b-029e-401b-bd39-2a5d1435fc5c",
+            "Value": "Your lay on hands ability adds an additional mercy. Select one additional mercy for which you qualify. When you use lay on hands to {g|Encyclopedia:Healing}heal{/g} {g|Encyclopedia:Damage}damage{/g} to one target, it also receives the additional effects of this mercy."
+        },
+        {
+            "Key": "072aa1c4-9bb2-4d83-94e9-11b813231989",
+            "Value": "You gain an additional wild talent. You must meet the prerequisites for this wild talent."
+        },
+        {
+            "Key": "e7a74bbb-3746-4900-82b1-7a7f9d73e8fb",
+            "Value": "Through constant practice, you have learned how to perform a special trick. You gain one additional rogue talent. You must meet the prerequisites for this rogue talent."
+        },
+        {
+            "Key": "3d83b592-faa6-485a-b05b-55f2a76c7ada",
+            "Value": "Through long practice, you have learned how to perform a special talent. You gain one additional slayer talent. You must meet the prerequisites for this slayer talent."
         },
     ],
 }
