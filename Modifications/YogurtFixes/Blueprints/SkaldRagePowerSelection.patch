@@ -1,0 +1,5 @@
+{
+    "IsPrerequisiteFor": [
+        "!bp_0c7f01fbbe687bb4baff8195cb02fe6a", // ExtraRagePowerSelection
+    ],
+}

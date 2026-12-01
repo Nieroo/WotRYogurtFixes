@@ -1,0 +1,93 @@
+{
+    "AssetId": "7bf4f968896242a395ff799c0f6c5e1f",
+    "Data": {
+        "$type": "ea44b1ffb0675104cb178df6459f3a21, BlueprintFeatureSelection",
+        "Components": [
+            {
+                "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                "m_Flags": 0,
+                "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
+                "Group": "Any",
+                "CheckInProgression": false,
+                "HideInUI": false,
+                "IsFeatureSelectionWhiteList": false,
+                "m_Feature": "!bp_29b480a26a88f9e47a10d8c9fab84ee6", // BattleProwessSelection
+            },
+            {
+                "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+                "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+                "FeatureTags": "ClassSpecific",
+            },
+        ],
+        "Comment": "",
+        "m_AllowNonContextActions": false,
+        "m_DisplayName": {
+            "m_Key": "1d431cf0-cf18-4976-a274-c8a47478a951",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Description": {
+            "m_Key": "bff66d76-b840-4cb5-9a44-c627c2f06599",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_DescriptionShort": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Icon": null,
+        "HideInUI": false,
+        "HideInCharacterSheetAndLevelUp": false,
+        "HideNotAvailibleInUI": false,
+        "Groups": [
+            "Feat",
+        ],
+        "Ranks": 20,
+        "ReapplyOnLevelUp": false,
+        "IsClassFeature": true,
+        "IsPrerequisiteFor": [],
+        "IgnorePrerequisites": false,
+        "ExceptWhiteListed": false,
+        "Obligatory": false,
+        "Mode": "Default",
+        "Group": "None",
+        "Group2": "None",
+        /**
+            "!bp_9093ceeefe9b84746a5993d619d7c86f", // AlliedSpellcaster
+            "!bp_c920f2cd2244d284aa69a146aeefcb2c", // BackToBack
+            "!bp_992fd59da1783de49b135ad89142c6d7", // CoordinatedDefense
+            "!bp_b186cea78dce3a04aacff0a81786008c", // CoordinatedManeuvers
+            "!bp_422dab7309e1ad343935f33a4d6e9f11", // Outflank
+            "!bp_5662d1b793db90c4b9ba68037fd2a768", // PreciseStrike
+            "!bp_6337b37f2a7c11b4ab0831d6780bce2a", // ShakeItOff
+            "!bp_0b707584fc2ea724aa72c396c2230dc7", // ShieldedCaster
+            "!bp_8976de442862f82488a4b138a0a89907", // ShieldWall
+            "!bp_1191ef3065e6f8e4f9fbe1b7e3c0f760", // SiezeTheMoment
+            "!bp_d26eb8ab2aabd0e45a4d7eec0340bbce", // TandemTrip
+            "!bp_c4b555225f565bb40a855c1bfeeff07e", // VolleyFireFeature
+        */
+        "m_Features": [],
+        "m_AllFeatures": [
+            "!bp_9093ceeefe9b84746a5993d619d7c86f",
+            "!bp_c920f2cd2244d284aa69a146aeefcb2c",
+            "!bp_992fd59da1783de49b135ad89142c6d7",
+            "!bp_b186cea78dce3a04aacff0a81786008c",
+            "!bp_422dab7309e1ad343935f33a4d6e9f11",
+            "!bp_5662d1b793db90c4b9ba68037fd2a768",
+            "!bp_6337b37f2a7c11b4ab0831d6780bce2a",
+            "!bp_0b707584fc2ea724aa72c396c2230dc7",
+            "!bp_8976de442862f82488a4b138a0a89907",
+            "!bp_1191ef3065e6f8e4f9fbe1b7e3c0f760",
+            "!bp_d26eb8ab2aabd0e45a4d7eec0340bbce",
+            "!bp_c4b555225f565bb40a855c1bfeeff07e",
+        ],
+        "ShowThisSelection": false,
+    },
+}

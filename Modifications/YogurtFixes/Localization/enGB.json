@@ -501,5 +501,13 @@
             "Key": "3d83b592-faa6-485a-b05b-55f2a76c7ada",
             "Value": "Through long practice, you have learned how to perform a special talent. You gain one additional slayer talent. You must meet the prerequisites for this slayer talent."
         },
+        {
+            "Key": "ExtraOracleRevelationSelection_NAME",
+            "Value": "Extra Revelation"
+        },
+        {
+            "Key": "ExtraOracleRevelationSelection_DESC",
+            "Value": "You gain one additional revelation. You must meet the prerequisites for this revelation."
+        },
     ],
 }

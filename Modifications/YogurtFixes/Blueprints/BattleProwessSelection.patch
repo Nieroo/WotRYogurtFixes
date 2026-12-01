@@ -1,0 +1,34 @@
+{
+    "_#ArrayMergeSettings": "Union",
+    "IsPrerequisiteFor": [
+        "!bp_0c7f01fbbe687bb4baff8195cb02fe6a", // ExtraRagePowerSelection
+    ],
+    /**
+        "!bp_5156331dc888e9347ae6fc81ad3f3cec", // CelestialTotemFeature
+        "!bp_774f79845d1683a43aa42ebd2a549497", // CelestialTotemGreaterFeature
+        "!bp_aba61e0b0e66bf3439cc247ee89fddae", // CelestialTotemLesserFeature
+        "!bp_d673c30720e8e7c4bb0903dc3c9ab649", // DaemonTotemFeature
+        "!bp_9a2f0ffe517d221459640a4ad85710d7", // DaemonTotemGreaterFeature
+        "!bp_45102fd7aab96f94d81ec80768549e12", // DaemonTotemLesserFeature
+        "!bp_abfaa9ad598093f45ac6ac1db58f9a40", // RollingDodgeFeature
+        "!bp_0eec6efbb7f66e148817c9f51b804f08", // CripplingBlowsFeature
+        "!bp_bc64d8f695f6d6448b3863d253353e7f", // PowerfulStanceFeature
+        "!bp_5bccc86dd1f187a4a99f092dc054c755", // WreckingBlowsFeature
+        "!bp_4a236ae23d5a4f76b3616ddfa337e724", // ClearMindFeature
+        "!bp_032402bde3fb47e39e6ebb6724ae9c22", // ComeAndGetMeFeature
+    */
+    "m_AllFeatures": [
+        "!bp_5156331dc888e9347ae6fc81ad3f3cec",
+        "!bp_774f79845d1683a43aa42ebd2a549497",
+        "!bp_aba61e0b0e66bf3439cc247ee89fddae",
+        "!bp_d673c30720e8e7c4bb0903dc3c9ab649",
+        "!bp_9a2f0ffe517d221459640a4ad85710d7",
+        "!bp_45102fd7aab96f94d81ec80768549e12",
+        "!bp_abfaa9ad598093f45ac6ac1db58f9a40",
+        "!bp_0eec6efbb7f66e148817c9f51b804f08",
+        "!bp_bc64d8f695f6d6448b3863d253353e7f",
+        "!bp_5bccc86dd1f187a4a99f092dc054c755",
+        "!bp_4a236ae23d5a4f76b3616ddfa337e724",
+        "!bp_032402bde3fb47e39e6ebb6724ae9c22",
+    ],
+}

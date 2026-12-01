@@ -1,0 +1,28 @@
+{
+    "_#Entries": [
+        {
+            "_#ArrayMergeSettings": "Merge",
+            "Components": [
+                {},
+                {},
+                {},
+                {
+                    "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                    "m_Flags": 0,
+                    "name": "$PrerequisiteFeature$a6b0e6c8-1f83-4f45-931a-8a4204469387",
+                    "Group": "Any",
+                    "CheckInProgression": false,
+                    "HideInUI": false,
+                    "IsFeatureSelectionWhiteList": false,
+                    "m_Feature": "!bp_29b480a26a88f9e47a10d8c9fab84ee6", // BattleProwessSelection
+                },
+            ],
+        },
+        {
+            "_#ArrayMergeSettings": "Union",
+            "m_AllFeatures": [
+                "!bp_7bf4f968896242a395ff799c0f6c5e1f", // custom (ExtraBattleProwessSelection.jbp)
+            ],
+        },
+    ],
+}

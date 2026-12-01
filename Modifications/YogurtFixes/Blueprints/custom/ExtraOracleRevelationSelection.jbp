@@ -1,0 +1,196 @@
+{
+    "AssetId": "e159bedbc94a4522a8ed3b54e40fe9c0",
+    "Data": {
+        "$type": "ea44b1ffb0675104cb178df6459f3a21, BlueprintFeatureSelection",
+        "Components": [
+            {
+                "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+                "m_Flags": 0,
+                "name": "$PrerequisiteFeature$dc256326-6a55-42ae-bfc1-30e61c5d5230",
+                "Group": "Any",
+                "CheckInProgression": false,
+                "HideInUI": false,
+                "IsFeatureSelectionWhiteList": false,
+                "m_Feature": "!bp_60008a10ad7ad6543b1f63016741a5d2", // OracleRevelationSelection
+            },
+            {
+                "$type": "6d43a0c88e994d04bd2859978dec9337, FeatureTagsComponent",
+                "name": "$FeatureTagsComponent$0d5c0bfd-2a88-4065-a79d-79699570ee3b",
+                "FeatureTags": "ClassSpecific",
+            },
+        ],
+        "Comment": "",
+        "m_AllowNonContextActions": false,
+        "m_DisplayName": {
+            "m_Key": "ExtraOracleRevelationSelection_NAME",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Description": {
+            "m_Key": "ExtraOracleRevelationSelection_DESC",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_DescriptionShort": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Icon": {
+            "guid": "f168300883709474193903c2ddb5cc86",
+            "fileid": 21300000,
+        },
+        "HideInUI": false,
+        "HideInCharacterSheetAndLevelUp": false,
+        "HideNotAvailibleInUI": false,
+        "Groups": [
+            "Feat",
+        ],
+        "Ranks": 20,
+        "ReapplyOnLevelUp": false,
+        "IsClassFeature": true,
+        "IsPrerequisiteFor": [],
+        "IgnorePrerequisites": false,
+        "ExceptWhiteListed": false,
+        "Obligatory": false,
+        "Mode": "Default",
+        "Group": "None",
+        "Group2": "None",
+        /**
+            "!bp_bc1cbe328e1cd214698e6da7fbd9400f", // // OracleRevelationAcidSkin
+            "!bp_7e9743e4be4aad9438a58988cfe521bb", // OracleRevelationAirBarrier
+            "!bp_b07a138d653a16146bc12d90637d5dd1", // OracleRevelationArmorOfBones
+            "!bp_9a67248ce68bd5f47a36d240ff8196e4", // OracleRevelationBattlecry
+            "!bp_c0c2b21d83dd2514c98ae8d3684ad981", // OracleRevelationBattlefieldClarity
+            "!bp_d518226e0f83aaf40aed6466d0ab3fb0", // OracleRevelationBlizzard
+            "!bp_1b9eebdfa2ad9d44eb60446d465b0cfd", // OracleRevelationBloodOfHeroes
+            "!bp_125294de0a922c34db4cd58ca7a200ac", // OracleRevelationBurningMagic
+            "!bp_ade57ae9bbe55c142a012c2453b3088c", // OracleRevelationChannel
+            "!bp_6e67eae3081853544b191943f5ed4534", // OracleRevelationCinderDance
+            "!bp_b830f7ed7a68fa349a08cccc35975bdd", // OracleRevelationClobberingStrike
+            "!bp_db1d9829383e78841a6f1145411a54b4", // OracleRevelationCombatHealer
+            "!bp_1a25afc333021a64cbe9f23ef8c5ebd8", // OracleRevelationDeathsTouch
+            "!bp_973a22b02c793ca49b48652e3d70ae80", // OracleRevelationEnhancedCures
+            "!bp_b459fee5bc4b33449bb883b0ac5a01d8", // OracleRevelationErosionTouch
+            "!bp_5b664b58c911bc944b1572fccf0e7f5f", // OracleRevelationFireBreath
+            "!bp_3fdc528f56566984fbbe0baaef0027a2", // OracleRevelationFirestorm
+            "!bp_e248a57686c53be4cb49b082057850f3", // OracleRevelationFluidNature
+            "!bp_bc2f6769fe042834db7120e3c8a50b47", // OracleRevelationFreezingSpells
+            "!bp_9a56368c28795544fbeb43fe70e1a40d", // OracleRevelationFriendToAnimals
+            "!bp_44dbe8e30c013544d85976671009d79d", // OracleRevelationHeatAura
+            "!bp_a1cd9835c6699534ca124fab239fdf1c", // OracleRevelationIceArmor
+            "!bp_cdeba08f8137cb141a9aa2f6fe55f99c", // OracleRevelationIceSkin
+            "!bp_1f72e7cdcc07d994bac4fb65fc341971", // OracleRevelationInvisibility
+            "!bp_7b3f171fe4577474ead600758543cbef", // OracleRevelationIronSkin
+            "!bp_5efbf89a8bf2ab34a883810fd0fcc216", // OracleRevelationLifeLeach
+            "!bp_ef97c9bcc1c54ea7993ef8b2489c908a", // OracleRevelationLifeLink
+            "!bp_17e537c174c7f0f4c9422c5ab5e3c2b8", // OracleRevelationLifesense
+            "!bp_b7b19ce8776f81547ad3bfb6ac859045", // OracleRevelationLightningBreath
+            "!bp_b29d13f63f371664e9ae25bd65e5c463", // OracleRevelationMightyPebble
+            "!bp_5fd4d9ba38a9f8745b39fb8baee58337", // OracleRevelationMoltenSkin
+            "!bp_3d2cd23869f0d98458169b88738f3c32", // OracleRevelationNatureWhispers
+            "!bp_96649fb9694c1164caf7b836898685aa", // OracleRevelationNearDeath
+            "!bp_60a1be62a0edf274580a1cdc5250293e", // OracleRevelationPhantomTouch
+            "!bp_504a1b83335abcb4eb1ba1227a1b9e06", // OracleRevelationPunitiveTransformation
+            "!bp_f7f37cff49bfc9b49a45d9f4fbb8aec3", // OracleRevelationResistLife
+            "!bp_a8ae26103124a1c409279392b8f56238", // OracleRevelationSacredCouncil
+            "!bp_3fa75c1a809882a4697db75daf8803e3", // OracleRevelationSafeCuring
+            "!bp_650b9b5efa60c5d4ea25faad3d346fcf", // OracleRevelationShardExplosion
+            "!bp_ba63899cf42ba8a459742078a526e7ec", // OracleRevelationSkillAtArms
+            "!bp_226c053a75fd7c34cab1b493f5847787", // OracleRevelationSoulSiphon
+            "!bp_279637adc9719db4c93352f71366eba8", // OracleRevelationSparkSkin
+            "!bp_8cf1bc6fe4d14304392496ff66023271", // OracleRevelationSpiritBoost
+            "!bp_a5ab3559cb7921a4a8c288110be248ec", // OracleRevelationSpiritOfNature
+            "!bp_b63f198db73edbc4b84d863cb681f5bc", // OracleRevelationSpiritOfTheWarrior
+            "!bp_899d6aa944ea9654fa829edcaedcf073", // OracleRevelationSpiritShield
+            "!bp_87bdea524911cfa4dacfe7243abe8b51", // OracleRevelationSpiritWalk
+            "!bp_4244aa481ad9a604db8442c02712c1e0", // OracleRevelationStoneStability
+            "!bp_0edd5395810cf3441a093ca49efb858f", // OracleRevelationStormOfSouls
+            "!bp_55e42ed24a0806140bccdcea79459f6a", // OracleRevelationThunderburst
+            "!bp_9333c3106d4a6c24d8f22279194aeeff", // OracleRevelationTouchOfAcid
+            "!bp_44df0246a8d254e4fb41305135ae2692", // OracleRevelationTouchOfElectricity
+            "!bp_7551135fc3779744396b229b38dca152", // OracleRevelationTouchOfFlame
+            "!bp_cd9791a958181544a8b71346ec0722db", // OracleRevelationVortexSpells
+            "!bp_84f5169d964185741b97e95a1f1f2a79", // OracleRevelationWarSight
+            "!bp_a63e315828427a54492724e06c0bd969", // OracleRevelationWintryTouch
+            "!bp_9c8997f740d5a634fb19ac32e0517180", // OracleRevelationFormOfFlame
+            "!bp_0a4c3556355747241b2d3dcc0a88ec10", // OracleRevelationWeaponMastery
+            "!bp_0234d0dd1cead22428e71a2500afa2e1", // OracleRevelationBondedMount
+            "!bp_89629bb513a70cb4596d1d780b95ea72", // OracleRevelationManeuverMasterySelection
+            "!bp_16935c4660ee4c7da976b5f6cafb43dd", // FortuneRevelationFeature
+            "!bp_8121fe70a7974970a8a560bd2267cc24", // MisfortuneRevelationFeature
+        */
+        "m_Features": [],
+        "m_AllFeatures": [
+            "!bp_bc1cbe328e1cd214698e6da7fbd9400f",
+            "!bp_7e9743e4be4aad9438a58988cfe521bb",
+            "!bp_b07a138d653a16146bc12d90637d5dd1",
+            "!bp_9a67248ce68bd5f47a36d240ff8196e4",
+            "!bp_c0c2b21d83dd2514c98ae8d3684ad981",
+            "!bp_d518226e0f83aaf40aed6466d0ab3fb0",
+            "!bp_1b9eebdfa2ad9d44eb60446d465b0cfd",
+            "!bp_125294de0a922c34db4cd58ca7a200ac",
+            "!bp_ade57ae9bbe55c142a012c2453b3088c",
+            "!bp_6e67eae3081853544b191943f5ed4534",
+            "!bp_b830f7ed7a68fa349a08cccc35975bdd",
+            "!bp_db1d9829383e78841a6f1145411a54b4",
+            "!bp_1a25afc333021a64cbe9f23ef8c5ebd8",
+            "!bp_973a22b02c793ca49b48652e3d70ae80",
+            "!bp_b459fee5bc4b33449bb883b0ac5a01d8",
+            "!bp_5b664b58c911bc944b1572fccf0e7f5f",
+            "!bp_3fdc528f56566984fbbe0baaef0027a2",
+            "!bp_e248a57686c53be4cb49b082057850f3",
+            "!bp_bc2f6769fe042834db7120e3c8a50b47",
+            "!bp_9a56368c28795544fbeb43fe70e1a40d",
+            "!bp_44dbe8e30c013544d85976671009d79d",
+            "!bp_a1cd9835c6699534ca124fab239fdf1c",
+            "!bp_cdeba08f8137cb141a9aa2f6fe55f99c",
+            "!bp_1f72e7cdcc07d994bac4fb65fc341971",
+            "!bp_7b3f171fe4577474ead600758543cbef",
+            "!bp_5efbf89a8bf2ab34a883810fd0fcc216",
+            "!bp_ef97c9bcc1c54ea7993ef8b2489c908a",
+            "!bp_17e537c174c7f0f4c9422c5ab5e3c2b8",
+            "!bp_b7b19ce8776f81547ad3bfb6ac859045",
+            "!bp_b29d13f63f371664e9ae25bd65e5c463",
+            "!bp_5fd4d9ba38a9f8745b39fb8baee58337",
+            "!bp_3d2cd23869f0d98458169b88738f3c32",
+            "!bp_96649fb9694c1164caf7b836898685aa",
+            "!bp_60a1be62a0edf274580a1cdc5250293e",
+            "!bp_504a1b83335abcb4eb1ba1227a1b9e06",
+            "!bp_f7f37cff49bfc9b49a45d9f4fbb8aec3",
+            "!bp_a8ae26103124a1c409279392b8f56238",
+            "!bp_3fa75c1a809882a4697db75daf8803e3",
+            "!bp_650b9b5efa60c5d4ea25faad3d346fcf",
+            "!bp_ba63899cf42ba8a459742078a526e7ec",
+            "!bp_226c053a75fd7c34cab1b493f5847787",
+            "!bp_279637adc9719db4c93352f71366eba8",
+            "!bp_8cf1bc6fe4d14304392496ff66023271",
+            "!bp_a5ab3559cb7921a4a8c288110be248ec",
+            "!bp_b63f198db73edbc4b84d863cb681f5bc",
+            "!bp_899d6aa944ea9654fa829edcaedcf073",
+            "!bp_87bdea524911cfa4dacfe7243abe8b51",
+            "!bp_4244aa481ad9a604db8442c02712c1e0",
+            "!bp_0edd5395810cf3441a093ca49efb858f",
+            "!bp_55e42ed24a0806140bccdcea79459f6a",
+            "!bp_9333c3106d4a6c24d8f22279194aeeff",
+            "!bp_44df0246a8d254e4fb41305135ae2692",
+            "!bp_7551135fc3779744396b229b38dca152",
+            "!bp_cd9791a958181544a8b71346ec0722db",
+            "!bp_84f5169d964185741b97e95a1f1f2a79",
+            "!bp_a63e315828427a54492724e06c0bd969",
+            "!bp_9c8997f740d5a634fb19ac32e0517180",
+            "!bp_0a4c3556355747241b2d3dcc0a88ec10",
+            "!bp_0234d0dd1cead22428e71a2500afa2e1",
+            "!bp_89629bb513a70cb4596d1d780b95ea72",
+            "!bp_16935c4660ee4c7da976b5f6cafb43dd",
+            "!bp_8121fe70a7974970a8a560bd2267cc24",
+        ],
+        "ShowThisSelection": false,
+    },
+}

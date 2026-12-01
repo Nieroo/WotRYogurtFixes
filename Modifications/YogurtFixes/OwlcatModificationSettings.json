@@ -1496,6 +1496,30 @@
         {
             "Guid": "2ba8a0040e0149e9ae9bfcb01a8ff01d",
             "Filename": "ExploiterExploitSelection.patch"
+        },
+        {
+            "Guid": "247a4068296e8be42890143f451b4b45",
+            "Filename": "BasicFeatSelection.patch"
+        },
+        {
+            "Guid": "e10c4f18a6c8b4342afe6954bde0587b",
+            "Filename": "ExtraFeatMythicFeat.patch"
+        },
+        {
+            "Guid": "a21acdafc0169f5488a9bd3256e2e65b",
+            "Filename": "DragonLevel2FeatSelection.patch"
+        },
+        {
+            "Guid": "2476514e31791394fa140f1a07941c96",
+            "Filename": "SkaldRagePowerSelection.patch"
+        },
+        {
+            "Guid": "29b480a26a88f9e47a10d8c9fab84ee6",
+            "Filename": "BattleProwessSelection.patch"
+        },
+        {
+            "Guid": "0c7f01fbbe687bb4baff8195cb02fe6a",
+            "Filename": "ExtraRagePowerSelection.patch"
         }
     ]
 }
