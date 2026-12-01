@@ -1,0 +1,14 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {
+            "m_Features": [
+                "!bp_16cc2c937ea8d714193017780e7d4fc6", // FavoriteEnemySelection
+                "!bp_f7b7c69d80dd12c40920803a8efb2306", // DemonslayerFavoriteEnemy
+                "!bp_e506d5dee7944b50824054c6526c6532", // HellKnightOrderOfTheNailProgression
+            ],
+        },
+        {},
+    ],
+}

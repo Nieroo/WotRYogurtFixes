@@ -1,0 +1,6 @@
+{
+    "IsPrerequisiteFor": [
+        "!bp_42f96fc8d6c80784194262e51b0a1d25", // ExtraArcanePool
+        "!bp_8acebba92ada26043873cae5b92cef7b", // AbundantArcanePool
+    ],
+}

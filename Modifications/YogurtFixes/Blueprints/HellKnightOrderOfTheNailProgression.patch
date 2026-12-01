@@ -1,0 +1,5 @@
+{
+    "IsPrerequisiteFor": [
+        "!bp_0226d84afe68462da8a392798f1225b8", // FavoredEnemySpellcasting
+    ],
+}

@@ -1,0 +1,20 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+            "$type": "17030ee91bfc7f24e93d3b6fa583dd09, PrerequisiteFeature",
+            "m_Flags": 0,
+            "name": "$PrerequisiteFeature$e2cdaa97-55cd-47fc-9dfd-0bcb66532ebf",
+            "Group": "Any",
+            "CheckInProgression": false,
+            "HideInUI": false,
+            "m_Feature": "!bp_330d055badafd5e45a5f5624dd005756", // SpellDanceFeature
+        },
+    ],
+}

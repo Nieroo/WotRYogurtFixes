@@ -1520,6 +1520,26 @@
         {
             "Guid": "0c7f01fbbe687bb4baff8195cb02fe6a",
             "Filename": "ExtraRagePowerSelection.patch"
+        },
+        {
+            "Guid": "0226d84afe68462da8a392798f1225b8",
+            "Filename": "FavoredEnemySpellcasting.patch"
+        },
+        {
+            "Guid": "e506d5dee7944b50824054c6526c6532",
+            "Filename": "HellKnightOrderOfTheNailProgression.patch"
+        },
+        {
+            "Guid": "42f96fc8d6c80784194262e51b0a1d25",
+            "Filename": "ExtraArcanePool.patch"
+        },
+        {
+            "Guid": "8acebba92ada26043873cae5b92cef7b",
+            "Filename": "AbundantArcanePool.patch"
+        },
+        {
+            "Guid": "330d055badafd5e45a5f5624dd005756",
+            "Filename": "SpellDanceFeature.patch"
         }
     ]
 }
