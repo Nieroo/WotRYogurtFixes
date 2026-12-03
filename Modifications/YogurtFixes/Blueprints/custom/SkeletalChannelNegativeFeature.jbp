@@ -8,12 +8,18 @@
                 "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
                 "name": "$AddFacts$e4eb907e-f159-435f-90ea-e134077206d1",
                 "m_Overrides": [],
+                /**
+                    "!bp_93f062bc0bf70e84ebae436e325e30e8", // ChannelEnergyFact
+                    "!bp_89df18039ef22174b81052e2e419c728", // ChannelNegativeEnergy
+                    "!bp_9be3aa47a13d5654cbcb8dbd40c325f2", // ChannelNegativeHeal
+                    //"!bp_5ba6b9cc18acafd45b6293d1e03221ac", // old (ClericSpontaneousInflict)
+                    "!bp_677c8d5d8e394e56a4950a26c1f9dbbf", // custom (SkeletalSpontaneousInflict.jbp)
+                */
                 "m_Facts": [
                     "!bp_93f062bc0bf70e84ebae436e325e30e8",
                     "!bp_89df18039ef22174b81052e2e419c728",
                     "!bp_9be3aa47a13d5654cbcb8dbd40c325f2",
-                    //"!bp_5ba6b9cc18acafd45b6293d1e03221ac", // old (ClericSpontaneousInflict)
-                    "!bp_677c8d5d8e394e56a4950a26c1f9dbbf", // new (custom)
+                    "!bp_677c8d5d8e394e56a4950a26c1f9dbbf",
                 ],
                 "Dummy": null,
                 "CasterLevel": 0,
@@ -21,7 +27,7 @@
                 "HasDifficultyRequirements": false,
                 "InvertDifficultyRequirements": false,
                 "MinDifficulty": "Story",
-            }
+            },
         ],
         "Comment": "",
         "m_AllowNonContextActions": false,

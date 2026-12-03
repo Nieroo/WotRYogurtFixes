@@ -1,0 +1,72 @@
+{
+    "AssetId": "512fc5dcfb6b42e2988633a61044ae0b",
+    "Data": {
+        "$type": "5f2bdd25f161a0d4c97bee89cf923d77, BlueprintCharacterClass",
+        "Components": [],
+        "Comment": "",
+        "LocalizedName": {
+            "m_Key": "a5e2b63b-6185-4541-b543-07dea4fe2b6d",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "LocalizedDescription": {
+            "m_Key": "9f3b1a74-d401-4c89-9e63-ffbb7eee4811",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "LocalizedDescriptionShort": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Icon": null,
+        "SkillPoints": 2,
+        "HitDie": "D8",
+        "HideIfRestricted": false,
+        "PrestigeClass": false,
+        "IsMythic": false,
+        "DlcType": "None",
+        "m_BaseAttackBonus": "!bp_4c936de4249b61e419a3fb775b9f2581", // BABMedium
+        "m_FortitudeSave": "!bp_dc0c7c1aba755c54f96c089cdf7d14a3", // SavesLow
+        "m_ReflexSave": "!bp_dc0c7c1aba755c54f96c089cdf7d14a3", // SavesLow
+        "m_WillSave": "!bp_ff4662bde9e75f145853417313842751", // SavesHigh
+        "m_Progression": "!bp_c7784cdabf146e74cba9af50742ad091", // UndeadProgression
+        "m_Spellbook": "!bp_9043af050a2fee641825e23d9c9a251a", // LichSkeletalClericSpellbookFeature
+        "ClassSkills": [
+            "SkillAthletics",
+            "SkillMobility",
+            "SkillPerception",
+            "SkillPersuasion",
+            "SkillLoreReligion",
+            "SkillKnowledgeArcana",
+            "SkillStealth",
+        ],
+        "IsDivineCaster": false,
+        "IsArcaneCaster": false,
+        /**
+            "!bp_2bed52fbf927d4848b7a36324ee8117e", // LichSkeletonArchtype
+        */
+        "m_Archetypes": [
+            "!bp_2bed52fbf927d4848b7a36324ee8117e",
+        ],
+        "StartingGold": 0,
+        "m_StartingItems": [],
+        "PrimaryColor": 0,
+        "SecondaryColor": 0,
+        "m_EquipmentEntities": [],
+        "MaleEquipmentEntities": [],
+        "FemaleEquipmentEntities": [],
+        "m_Difficulty": 1,
+        "RecommendedAttributes": [],
+        "NotRecommendedAttributes": [],
+        "m_SignatureAbilities": [],
+        "m_DefaultBuild": null,
+        "m_AdditionalVisualSettings": null,
+    },
+}
