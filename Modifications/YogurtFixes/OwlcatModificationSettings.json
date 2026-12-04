@@ -1540,6 +1540,10 @@
         {
             "Guid": "330d055badafd5e45a5f5624dd005756",
             "Filename": "SpellDanceFeature.patch"
+        },
+        {
+            "Guid": "4843cb4c23951f54290c5149a4907f54",
+            "Filename": "LoreReligionUseAbility.patch"
         }
     ]
 }

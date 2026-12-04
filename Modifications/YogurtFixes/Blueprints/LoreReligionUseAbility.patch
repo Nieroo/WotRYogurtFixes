@@ -1,0 +1,27 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {
+            "Actions": {
+                "Actions": [
+                    {},
+                    {
+                        "IfTrue": {
+                            "Actions": [
+                                {
+                                    "Descriptor": {
+                                        //"m_IntValue": 2251385349325311, // many descriptors...
+                                        "m_IntValue": 1125485442482687, // many descriptors... - Hex (1125899906842624)
+                                    },
+                                },
+                            ],
+                        },
+                    },
+                ],
+            },
+        },
+        {},
+        {},
+        {},
+    ],
+}
