@@ -1552,6 +1552,18 @@
         {
             "Guid": "c5989f96b6184573988a305b4220b9b5",
             "Filename": "MongrelsBlessingBuff.patch"
+        },
+        {
+            "Guid": "a4195deeb13eb9c4b93b6987839b60c7",
+            "Filename": "DaemonTotemBuff.patch"
+        },
+        {
+            "Guid": "fdfe1ed563380dc47b7e69e7cba81adc",
+            "Filename": "OracleRevelationSoulSiphonAbility.patch"
+        },
+        {
+            "Guid": "11dbdcadc7d74dc09e70ef386931a14f",
+            "Filename": "EveryoneIsMortal.patch"
         }
     ]
 }
