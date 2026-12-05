@@ -1564,6 +1564,14 @@
         {
             "Guid": "11dbdcadc7d74dc09e70ef386931a14f",
             "Filename": "EveryoneIsMortal.patch"
+        },
+        {
+            "Guid": "c66afbc07845e4245bf62021b7278a43",
+            "Filename": "DragonDiscipleBiteBasic.patch"
+        },
+        {
+            "Guid": "bd4417c15511afe42850fb4d3a6b4a32",
+            "Filename": "MythicDemonGore.patch"
         }
     ]
 }

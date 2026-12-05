@@ -1,0 +1,48 @@
+{
+    "AssetId": "c565e2a8ed0f425abf0cfafd437cc96f",
+    "Data": {
+        "$type": "ca24785c24384d142a6c22d7585bb3a6, BlueprintWeaponEnchantment",
+        "Components": [
+            {
+                "$type": "63ffdb143907e1147920ffb7c79a603d, WeaponDamageMultiplierStatReplacement",
+                "name": "$WeaponDamageMultiplierStatReplacement$0c0776ac-6832-4bc3-bba6-9be70b963566",
+                "m_Overrides": [],
+                "Stat": "Strength",
+                "Multiplier": 1.5,
+            },
+        ],
+        "Comment": "",
+        "m_AllowNonContextActions": false,
+        "m_EnchantName": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Description": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Prefix": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_Suffix": {
+            "m_Key": "",
+            "m_OwnerString": "",
+            "m_OwnerPropertyPath": "",
+            "m_JsonPath": "",
+            "Shared": null,
+        },
+        "m_EnchantmentCost": 0,
+        "m_IdentifyDC": 0,
+        "WeaponFxPrefab": null,
+    },
+}
