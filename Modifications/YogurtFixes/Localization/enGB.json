@@ -513,5 +513,9 @@
             "Key": "5179b421-32ae-4d6b-9e78-49dbd88e7683",
             "Value": "At 1st level, a spell dancer gains the ability to expend 1 point from his arcane pool as a swift action to gain a +10 enhancement bonus to his movement rate and a +2 bonus to AC against attacks of opportunity for 1 minute. For every four levels beyond 1st, the spell dancer gains another +10 enhancement bonus to movement and +2 to AC against attacks of opportunity. At 5th level, once per spell dance as a swift action, the spell dancer may use blur or haste on himself. These abilities last for 1 round. At 9th level, the spell dancer may instead take a swift action to use dimension door as a spell-like ability once during a spelldance. At 13th level, the spell dancer may instead choose to take a swift action to gain freedom of movement for 1d4 rounds."
         },
+        {
+            "Key": "60105a00-2f13-4c8c-bc52-d49e328b9315",
+            "Value": "Negative Level"
+        },
     ],
 }

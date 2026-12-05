@@ -1,0 +1,101 @@
+{
+    "Components": [
+        {
+            "$type": "25d172d2be8f52f468b2050d14d59806, AddFactContextActions",
+            "name": "$AddFactContextActions$ff879e70-4b21-4563-ac32-759f68845392",
+            "Activated": {
+                "Actions": [
+                    {
+                        "$type": "bdc93cbacbdc05843a933659f15c1302, ContextActionDealDamage",
+                        "name": "$ContextActionDealDamage$aa7c9461-8528-4034-b87e-17525eb5e09c",
+                        "m_Type": "EnergyDrain",
+                        "DamageType": {
+                            "Type": "Physical",
+                            "Common": {
+                                "Reality": 0,
+                                "Alignment": 0,
+                                "Precision": false,
+                            },
+                            "Physical": {
+                                "Material": 0,
+                                "Form": "Slashing",
+                                "Enhancement": 0,
+                                "EnhancementTotal": 0,
+                            },
+                            "Energy": "Fire",
+                        },
+                        "Drain": false,
+                        "AbilityType": "Unknown",
+                        "EnergyDrainType": "Permanent",
+                        "Duration": {
+                            "Rate": "Days",
+                            "DiceType": "Zero",
+                            "DiceCountValue": {
+                                "ValueType": "Simple",
+                                "Value": 0,
+                                "ValueRank": "Default",
+                                "ValueShared": "Damage",
+                                "Property": "None",
+                                "m_CustomProperty": null,
+                            },
+                            "BonusValue": {
+                            "ValueType": "Simple",
+                            "Value": 1,
+                            "ValueRank": "Default",
+                            "ValueShared": "Damage",
+                            "Property": "None",
+                            "m_CustomProperty": null,
+                            },
+                            "m_IsExtendable": true,
+                        },
+                        "ReadPreRolledFromSharedValue": false,
+                        "PreRolledSharedValue": "Damage",
+                        "Value": {
+                            "DiceType": "Zero",
+                            "DiceCountValue": {
+                                "ValueType": "Simple",
+                                "Value": 0,
+                                "ValueRank": "Default",
+                                "ValueShared": "Damage",
+                                "Property": "None",
+                                "m_CustomProperty": null,
+                            },
+                            "BonusValue": {
+                                "ValueType": "Simple",
+                                "Value": 1,
+                                "ValueRank": "Default",
+                                "ValueShared": "Damage",
+                                "Property": "None",
+                                "m_CustomProperty": null,
+                            },
+                        },
+                        "Half": false,
+                        "AlreadyHalved": false,
+                        "IsAoE": false,
+                        "HalfIfSaved": false,
+                        "IgnoreCritical": false,
+                        "UseMinHPAfterDamage": false,
+                        "MinHPAfterDamage": 0,
+                        "WriteResultToSharedValue": false,
+                        "ResultSharedValue": "Damage",
+                        "WriteCriticalToSharedValue": false,
+                        "CriticalSharedValue": "Damage",
+                    },
+                    {
+                        "$type": "120df4726e71c854e95f84b87a99a3c5, ContextActionSpawnFx",
+                        "name": "$ContextActionSpawnFx$eee036f4-aabb-4749-bda6-1f95fdcba570",
+                        "PrefabLink": {
+                            "AssetId": "c4b83c8890a517b4abb235c9cc8e908f",
+                        },
+                    },
+                ],
+            },
+            "Deactivated": {
+                "Actions": [],
+            },
+            "NewRound": {
+                "Actions": [],
+            },
+        },
+    ],
+}

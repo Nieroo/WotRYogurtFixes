@@ -1,0 +1,24 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+            "m_Progression": "AsIs",
+        },
+        {
+            "$type": "018ffdf3c815bfa4189c0fc4cf1c9b19, RecalculateOnStatChange",
+            "m_Flags": 0,
+            "name": "$RecalculateOnStatChange$d6eb598b-4f4e-4845-a2c0-23102a262ef9",
+            "UseKineticistMainStat": false,
+            "Stat": "Charisma",
+        },
+    ],
+    "ReapplyOnLevelUp": true,
+}

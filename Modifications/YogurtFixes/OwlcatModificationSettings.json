@@ -1544,6 +1544,14 @@
         {
             "Guid": "4843cb4c23951f54290c5149a4907f54",
             "Filename": "LoreReligionUseAbility.patch"
+        },
+        {
+            "Guid": "d6821b4401584f469cae3492aeba9808",
+            "Filename": "MongrelsBlessingFeature.patch"
+        },
+        {
+            "Guid": "c5989f96b6184573988a305b4220b9b5",
+            "Filename": "MongrelsBlessingBuff.patch"
         }
     ]
 }
