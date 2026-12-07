@@ -1,0 +1,16 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "_#NullMergeSettings": "Merge",
+    "m_DisplayName": {
+        "m_Key": "b3340405-6261-4129-96a0-983305ebbc46",
+    },
+    "m_Description": {
+        "m_Key": "02ec4693-06b1-422c-b3d7-ee95db0add74",
+    },
+    "m_Icon": {
+        "guid": "34673a2e968e17c4ca73ec93af01a835",
+        "fileid": 21300000,
+    },
+    "m_Flags": null,
+    "Stacking": "Replace",
+}

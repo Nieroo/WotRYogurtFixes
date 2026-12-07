@@ -1,0 +1,22 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "_#NullMergeSettings": "Merge",
+    "Components": [
+        {
+            "m_BaseValueType": "CharacterLevel",
+        },
+        {},
+    ],
+    "m_DisplayName": {
+        "m_Key": "71ede839-29d8-48b6-acc7-abfd53743179",
+    },
+    "m_Description": {
+        "m_Key": "96e81e97-c90f-4f91-996f-84f45060e40f",
+    },
+    "m_Icon": {
+        "guid": "34673a2e968e17c4ca73ec93af01a835",
+        "fileid": 21300000,
+    },
+    "m_Flags": null,
+    "Stacking": "Replace",
+}

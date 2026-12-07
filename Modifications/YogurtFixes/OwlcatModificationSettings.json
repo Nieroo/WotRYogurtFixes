@@ -1572,6 +1572,86 @@
         {
             "Guid": "bd4417c15511afe42850fb4d3a6b4a32",
             "Filename": "MythicDemonGore.patch"
+        },
+        {
+            "Guid": "1b92146b8a9830d4bb97ab694335fa7c",
+            "Filename": "DispellingAttack.patch"
+        },
+        {
+            "Guid": "9e0d01f2eb934a74bb27d0dbe924aaa7",
+            "Filename": "WeakeningWoundBuff.patch"
+        },
+        {
+            "Guid": "2b61127f29ba97942868e8677b7633e6",
+            "Filename": "WeakeningWoundFeature.patch"
+        },
+        {
+            "Guid": "7787030571e87704d9177401c595408e",
+            "Filename": "SlowReactions.patch"
+        },
+        {
+            "Guid": "d6b572cac9e3ad142a13dfc4c658ef10",
+            "Filename": "SlowReactionsBuff.patch"
+        },
+        {
+            "Guid": "ce72662a812b1f242849417b2c784b5e",
+            "Filename": "ConfoundingBlades.patch"
+        },
+        {
+            "Guid": "ba6bea8c93c64764ab7e5bbdb88fb9a6",
+            "Filename": "EmboldeningStrike.patch"
+        },
+        {
+            "Guid": "7e9f9414d9694cfcb3e3dd104e2d7ce5",
+            "Filename": "EmboldeningStrikeBuff.patch"
+        },
+        {
+            "Guid": "9b9eac6709e1c084cb18c3a366e0ec87",
+            "Filename": "SneakAttack.patch"
+        },
+        {
+            "Guid": "c3d08fdb481aa2e4a9f71c4349141826",
+            "Filename": "UndergroundChemistSelection.patch"
+        },
+        {
+            "Guid": "67f499218a0e22944abab6fe1c9eaeee",
+            "Filename": "VivsectionistDiscoverySelection.patch"
+        },
+        {
+            "Guid": "04430ad24988baa4daa0bcd4f1c7d118",
+            "Filename": "SlayerTalentSelection2.patch"
+        },
+        {
+            "Guid": "43d1b15873e926848be2abf0ea3ad9a8",
+            "Filename": "SlayerTalentSelection6.patch"
+        },
+        {
+            "Guid": "913b9cf25c9536949b43a2651b7ffb66",
+            "Filename": "SlayerTalentSelection10.patch"
+        },
+        {
+            "Guid": "94e2cd84bf3a8e04f8609fe502892f4f",
+            "Filename": "BardTalentSelection.patch"
+        },
+        {
+            "Guid": "d2a8fde8985691045b90e1ec57e3cc57",
+            "Filename": "SkaldTalentSelection.patch"
+        },
+        {
+            "Guid": "a33b99f95322d6741af83e9381b2391c",
+            "Filename": "AdvanceTalents.patch"
+        },
+        {
+            "Guid": "b696bd7cb38da194fa3404032483d1db",
+            "Filename": "CripplingStrike.patch"
+        },
+        {
+            "Guid": "719d4539f7824eb99b8c6668e77820d2",
+            "Filename": "PetrifyingStrike.patch"
+        },
+        {
+            "Guid": "b4befb0a9b58e0e4687942661c55198d",
+            "Filename": "WearyingStrike.patch"
         }
     ]
 }

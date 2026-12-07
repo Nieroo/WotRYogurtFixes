@@ -1,0 +1,13 @@
+{
+    "_#ArrayMergeSettings": "Union",
+    /**
+        "!bp_ba6bea8c93c64764ab7e5bbdb88fb9a6", // EmboldeningStrike
+        "!bp_719d4539f7824eb99b8c6668e77820d2", // PetrifyingStrike
+        "!bp_b4befb0a9b58e0e4687942661c55198d", // WearyingStrike
+    */
+    "m_AllFeatures": [
+        "!bp_ba6bea8c93c64764ab7e5bbdb88fb9a6",
+        "!bp_719d4539f7824eb99b8c6668e77820d2",
+        "!bp_b4befb0a9b58e0e4687942661c55198d",
+    ],
+}

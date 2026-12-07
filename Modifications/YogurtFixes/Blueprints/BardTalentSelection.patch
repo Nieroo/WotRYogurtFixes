@@ -1,0 +1,11 @@
+{
+    "_#ArrayMergeSettings": "Union",
+    /**
+        "!bp_2b61127f29ba97942868e8677b7633e6", // WeakeningWoundFeature
+        "!bp_b4befb0a9b58e0e4687942661c55198d", // WearyingStrike
+    */
+    "m_AllFeatures": [
+        "!bp_2b61127f29ba97942868e8677b7633e6",
+        "!bp_b4befb0a9b58e0e4687942661c55198d",
+    ],
+}

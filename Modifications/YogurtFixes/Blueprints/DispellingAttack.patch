@@ -1,0 +1,42 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {
+            "Actions": {
+                "Actions": [
+                    {
+                        "ConditionsChecker": {
+                            "Conditions": [
+                                {},
+                                {
+                                    "$type": "1d392c8d9feed78408fbcb18f9468fb9, OrAndLogic",
+                                    "name": "$OrAndLogic$f9abb2d1-6848-4649-a2f5-286e2e8fe874",
+                                    "Not": false,
+                                    "Comment": "",
+                                    "ConditionsChecker": {
+                                        "Operation": "Or",
+                                        "Conditions": [
+                                            {
+                                                "$type": "d90537092b2e2114aaf76d16a8c48706, ContextConditionIsFlanked",
+                                                "name": "$ContextConditionIsFlanked$4f823cf2-7696-4d04-a68d-b7270e254af1",
+                                                "Not": false,
+                                            },
+                                            {
+                                                "$type": "e25308c97da21764583adeec7fbed81e, ContextConditionIsFlatFooted",
+                                                "name": "$ContextConditionIsFlatFooted$cb21bbda-b408-451a-8903-93e540487de8",
+                                                "Not": false,
+                                            },
+                                        ],
+                                    },
+                                },
+                            ],
+                        },
+                    },
+                ],
+            },
+        },
+        {},
+        {},
+    ],
+}
