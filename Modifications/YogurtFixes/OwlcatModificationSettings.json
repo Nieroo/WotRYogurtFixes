@@ -1652,6 +1652,10 @@
         {
             "Guid": "b4befb0a9b58e0e4687942661c55198d",
             "Filename": "WearyingStrike.patch"
+        },
+        {
+            "Guid": "4c5dbc39349e0f04898e105dc8af3c2a",
+            "Filename": "RottenDissectorEffectBuff.patch"
         }
     ]
 }

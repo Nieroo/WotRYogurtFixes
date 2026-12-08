@@ -1,0 +1,26 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {
+            "Action": {
+                "Actions": [
+                    {
+                        "$type": "1b9e62c4386755a4fb2a43bedd02c523, ContextActionOnOwner",
+                        "name": "$ContextActionOnOwner$aba408dd-c366-4c90-a200-17547b43eba7",
+                    },
+                ],
+            },
+        },
+        {
+            "NotCriticalHit": false,
+            "Action": {
+                "Actions": [
+                    {
+                        "$type": "1b9e62c4386755a4fb2a43bedd02c523, ContextActionOnOwner",
+                        "name": "$ContextActionOnOwner$078d05e7-9635-4d76-8a44-fdc97a9ddc0a",
+                    },
+                ],
+            },
+        },
+    ],
+}
