@@ -1,0 +1,23 @@
+{
+    "Components": [
+        {
+            "$type": "d79ad4ed064aa4f43ace0e9c238fb9b9, AddFacts",
+            "name": "$AddFacts$50ff097f-1f9b-4dcb-bd63-32abcc8e6583",
+            /**
+                "!bp_6e5d57a733d1eea46a9022a304f2c728", // ScentFeature
+            */
+            "m_Facts": [
+                "!bp_6e5d57a733d1eea46a9022a304f2c728",
+            ],
+            "Dummy": null,
+            "CasterLevel": 0,
+            "DoNotRestoreMissingFacts": false,
+            "HasDifficultyRequirements": false,
+            "InvertDifficultyRequirements": false,
+            "MinDifficulty": "Story",
+        },
+    ],
+    "m_Icon": {
+        "guid": "0edae92ab4f67ae4c923baa6bce318ef",
+    },
+}

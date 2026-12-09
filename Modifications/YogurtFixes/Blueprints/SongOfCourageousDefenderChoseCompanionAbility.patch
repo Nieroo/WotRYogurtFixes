@@ -1,0 +1,18 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {
+            "Actions": {
+                "Actions": [
+                    {
+                        "m_Buff": "!bp_f4300d92847d489ba394896a41a7ca1b", // SongOfCourageousDefenderCompanionBuff
+                    },
+                ],
+            },
+        },
+        {},
+    ],
+    "m_Icon": {
+        "guid": "ebe85b909fba9534ebc484f800f62083",
+    },
+}

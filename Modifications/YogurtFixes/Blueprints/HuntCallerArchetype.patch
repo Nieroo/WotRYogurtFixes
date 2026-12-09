@@ -1,0 +1,34 @@
+{
+    "AddFeatures": [
+        {
+            "Level": 2,
+            "m_Features": [
+                "!bp_311b342049e69ec45a4f47e4150f0008",
+            ],
+        },
+        {
+            "Level": 6,
+            "m_Features": [
+                "!bp_f0e41e160d475914fb3306d16827ed18",
+            ],
+        },
+        {
+            "Level": 10,
+            "m_Features": [
+                "!bp_8debcb06fccab7249a09db5e58be954e",
+            ],
+        },
+        {
+            "Level": 14,
+            "m_Features": [
+                "!bp_45e8873cc6894fd42b98d7745b42e826",
+            ],
+        },
+        {
+            "Level": 18,
+            "m_Features": [
+                "!bp_d62c37cd671849f4a898c91c34660bc5",
+            ],
+        },
+    ],
+}

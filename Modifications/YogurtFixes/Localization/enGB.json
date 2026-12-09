@@ -517,5 +517,13 @@
             "Key": "60105a00-2f13-4c8c-bc52-d49e328b9315",
             "Value": "Negative Level"
         },
+        {
+            "Key": "b7e69ae3-60e0-40bb-ade0-7352e1f8dd53",
+            "Value": "At 2nd level, the hunt caller's raging song unlocks animalistic senses in her allies. By spending 1 round of raging song, the hunt caller can affect all allies within 30 feet for 1 hour. The allies gain +3 competence bonus on Perception and Lore (Nature) checks."
+        },
+        {
+            "Key": "ed14dd4a-4d58-4fb6-a5a0-08ea967bfef6",
+            "Value": "The Azata starts a performance that grants allies DR 5/— and immunity to fear effects. Azata may choose one ally, and all enemies within 50 feet of the Azata must succeed at a Will saving throw or be forced to attack the chosen companion. The base DC for this saving throw is equal to 10 + half the Azata's character level + their mythic rank + their highest ability modifier."
+        },
     ],
 }

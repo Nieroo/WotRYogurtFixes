@@ -1,0 +1,82 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {
+            "Actions": {
+                "Actions": [
+                    {
+                        "AfterSpawn": {
+                            "Actions": [
+                                {},
+                                {},
+                                {},
+                                {
+                                    "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+                                    "name": "$Conditional$087741b4-e5b1-4eb1-8947-42a308c2ddd3",
+                                    "Comment": "",
+                                    "ConditionsChecker": {
+                                        "Operation": "And",
+                                        "Conditions": [
+                                            {
+                                                "$type": "43f75bd73450e1f4aa1f6163f51956e3, ContextConditionCasterHasFact",
+                                                "name": "$ContextConditionCasterHasFact$04fae0a5-219f-46c8-898c-35aef336f43a",
+                                                "Not": false,
+                                                "m_Fact": "!bp_49a72b24ad604be481ad73994e14a34b", // DiscordantVoice
+                                            },
+                                        ],
+                                    },
+                                    "IfTrue": {
+                                        "Actions": [
+                                            {
+                                                "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+                                                "name": "$ContextActionApplyBuff$0a746abe-0925-4cff-a957-6a7dfc7809df",
+                                                "m_Buff": "!bp_f317be58d487409f9c0997519b44b1a8", // DiscordantVoiceBuff
+                                                "Permanent": true,
+                                                "UseDurationSeconds": false,
+                                                "DurationValue": {
+                                                    "Rate": "Rounds",
+                                                    "DiceType": "Zero",
+                                                    "DiceCountValue": {
+                                                        "ValueType": "Simple",
+                                                        "Value": 0,
+                                                        "ValueRank": "Default",
+                                                        "ValueShared": "Damage",
+                                                        "Property": "None",
+                                                        "m_CustomProperty": null,
+                                                        "m_AbilityParameter": "Level",
+                                                    },
+                                                    "BonusValue": {
+                                                        "ValueType": "Simple",
+                                                        "Value": 0,
+                                                        "ValueRank": "Default",
+                                                        "ValueShared": "Damage",
+                                                        "Property": "None",
+                                                        "m_CustomProperty": null,
+                                                        "m_AbilityParameter": "Level",
+                                                    },
+                                                    "m_IsExtendable": true,
+                                                },
+                                                "DurationSeconds": 0.0,
+                                                "IsFromSpell": false,
+                                                "IsNotDispelable": true,
+                                                "ToCaster": false,
+                                                "AsChild": false,
+                                                "SameDuration": false,
+                                                "NotLinkToAreaEffect": false,
+                                                "IgnoreParentContext": false,
+                                            },
+                                        ],
+                                    },
+                                    "IfFalse": {
+                                        "Actions": [],
+                                    },
+                                },
+                            ],
+                        },
+                    },
+                ],
+            },
+        },
+        {},
+    ],
+}

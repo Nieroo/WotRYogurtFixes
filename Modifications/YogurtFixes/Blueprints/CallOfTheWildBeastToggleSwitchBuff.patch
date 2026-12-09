@@ -1,0 +1,129 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {},
+        {},
+        {},
+        {
+            "$type": "25d172d2be8f52f468b2050d14d59806, AddFactContextActions",
+            "name": "$AddFactContextActions$ff879e70-4b21-4563-ac32-759f68845392",
+            "Activated": {
+                "Actions": [
+                    {
+                        "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+                        "name": "$Conditional$a0b536af-4316-4c4a-9e68-a74592941232",
+                        "Comment": "",
+                        "ConditionsChecker": {
+                            "Operation": "And",
+                            "Conditions": [
+                                {
+                                    "$type": "43f75bd73450e1f4aa1f6163f51956e3, ContextConditionCasterHasFact",
+                                    "name": "$ContextConditionCasterHasFact$7fc1b4df-b64d-45fc-8657-f7e3b5299698",
+                                    "Not": false,
+                                    "m_Fact": "!bp_49a72b24ad604be481ad73994e14a34b", // DiscordantVoice
+                                },
+                            ],
+                        },
+                        "IfTrue": {
+                            "Actions": [
+                                {
+                                    "$type": "5d13a597de91e4746b804f8233518523, ContextActionApplyBuff",
+                                    "name": "$ContextActionApplyBuff$2693bcc5-0097-41e5-8c50-97db8aac4ee1",
+                                    "m_Buff": "!bp_f317be58d487409f9c0997519b44b1a8", // DiscordantVoiceBuff
+                                    "Permanent": false,
+                                    "UseDurationSeconds": false,
+                                    "DurationValue": {
+                                        "Rate": "Rounds",
+                                        "DiceType": "Zero",
+                                        "DiceCountValue": {
+                                            "ValueType": "Simple",
+                                            "Value": 0,
+                                            "ValueRank": "Default",
+                                            "ValueShared": "Damage",
+                                            "Property": "None",
+                                            "m_CustomProperty": null,
+                                            "m_AbilityParameter": "Level",
+                                            "PropertyName": "Value1",
+                                        },
+                                        "BonusValue": {
+                                            "ValueType": "Simple",
+                                            "Value": 0,
+                                            "ValueRank": "Default",
+                                            "ValueShared": "Damage",
+                                            "Property": "None",
+                                            "m_CustomProperty": null,
+                                            "m_AbilityParameter": "Level",
+                                            "PropertyName": "Value1",
+                                        },
+                                        "m_IsExtendable": true,
+                                    },
+                                    "DurationSeconds": 0.0,
+                                    "IsFromSpell": false,
+                                    "IsNotDispelable": true,
+                                    "ToCaster": false,
+                                    "AsChild": true,
+                                    "SameDuration": true,
+                                    "NotLinkToAreaEffect": false,
+                                    "IgnoreParentContext": false,
+                                },
+                            ],
+                        },
+                        "IfFalse": {
+                            "Actions": [],
+                        },
+                    },
+                ],
+            },
+            "Deactivated": {
+                "Actions": [],
+            },
+            "NewRound": {
+                "Actions": [
+                    {
+                        "$type": "52d8973f2e470e14c97b74209680491a, Conditional",
+                        "name": "$Conditional$a0b536af-4316-4c4a-9e68-a74592941232",
+                        "Comment": "",
+                        "ConditionsChecker": {
+                            "Operation": "And",
+                            "Conditions": [
+                                {
+                                    "$type": "72a5648a7abcbd748b5d2a601acb616d, ContextConditionHasBuff",
+                                    "name": "$ContextConditionHasBuff$eaf0fea2-240c-428f-b1aa-3b81e4df3022",
+                                    "Not": true,
+                                    "m_Buff": "!bp_00d8fbe9cf61dc24298be8d95500c84b", // BeastShapeIBuff
+                                },
+                                {
+                                    "$type": "72a5648a7abcbd748b5d2a601acb616d, ContextConditionHasBuff",
+                                    "name": "$ContextConditionHasBuff$8b0da361-ac1f-4572-a024-9ecfe860ceea",
+                                    "Not": true,
+                                    "m_Buff": "!bp_200bd9b179ee660489fe88663115bcbc", // BeastShapeIIBuff
+                                },
+                                {
+                                    "$type": "72a5648a7abcbd748b5d2a601acb616d, ContextConditionHasBuff",
+                                    "name": "$ContextConditionHasBuff$774d7f25-4cff-4956-adc9-053a9e9cde4b",
+                                    "Not": true,
+                                    "m_Buff": "!bp_0c0afabcfddeecc40a1545a282f2bec8", // BeastShapeIIIBuff
+                                },
+                            ],
+                        },
+                        "IfTrue": {
+                            "Actions": [
+                                {
+                                    "$type": "23ddfb172c2d3c144ab007dec380d712, ContextActionRemoveBuff",
+                                    "name": "$ContextActionRemoveBuff$334bdc25-9801-4b64-95a6-7f6ab3b3f9aa",
+                                    "m_Buff": "!bp_f317be58d487409f9c0997519b44b1a8", // DiscordantVoiceBuff
+                                    "RemoveRank": false,
+                                    "ToCaster": true,
+                                },
+                            ],
+                        },
+                        "IfFalse": {
+                            "Actions": [],
+                        },
+                    },
+                ],
+            },
+        },
+    ],
+}

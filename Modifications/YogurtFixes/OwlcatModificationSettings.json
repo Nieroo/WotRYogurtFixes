@@ -1656,6 +1656,114 @@
         {
             "Guid": "4c5dbc39349e0f04898e105dc8af3c2a",
             "Filename": "RottenDissectorEffectBuff.patch"
+        },
+        {
+            "Guid": "f317be58d487409f9c0997519b44b1a8",
+            "Filename": "DiscordantVoiceBuff.patch"
+        },
+        {
+            "Guid": "c08bd33a377d5014a81be94e33ec8ce4",
+            "Filename": "InspireCompetenceArea.patch"
+        },
+        {
+            "Guid": "176b86df542146ee81fe7d2f11920862",
+            "Filename": "ArchaeologistLuckActivatableBuff.patch"
+        },
+        {
+            "Guid": "37ac433e7814af44daf9f8144ae29892",
+            "Filename": "DirgeBardAnimateDead.patch"
+        },
+        {
+            "Guid": "d63dce0f272ba2d4aa13000470398d63",
+            "Filename": "InciteRageAllArea.patch"
+        },
+        {
+            "Guid": "8c4fd370dcdd4580aa1759b86cf284c0",
+            "Filename": "InciteRageAllAreaPenta.patch"
+        },
+        {
+            "Guid": "09e27ddbefb34cb9a398b0c8224687fe",
+            "Filename": "BlazingRondoAreaEffect.patch"
+        },
+        {
+            "Guid": "ac783feed9dea91469d61ebb5f9d2e97",
+            "Filename": "InspiredRageArea.patch"
+        },
+        {
+            "Guid": "8da16cbe066f876488712a3abbba48e0",
+            "Filename": "SongOfStrengthArea.patch"
+        },
+        {
+            "Guid": "6e6113f10243202429467186274b2084",
+            "Filename": "SongOfTheFallenArea.patch"
+        },
+        {
+            "Guid": "311b342049e69ec45a4f47e4150f0008",
+            "Filename": "SongOfTheSensesFeature.patch"
+        },
+        {
+            "Guid": "5860ff292cd73f7438049b175bbefdd9",
+            "Filename": "SongOfTheSensesAbility.patch"
+        },
+        {
+            "Guid": "4727056310f1b4346b3dd27fec33a431",
+            "Filename": "SongOfTheSensesArea.patch"
+        },
+        {
+            "Guid": "3cef02737be9d434698ba7a1427d2e77",
+            "Filename": "SongOfTheSensesBuff.patch"
+        },
+        {
+            "Guid": "f0e41e160d475914fb3306d16827ed18",
+            "Filename": "InspireScentFeature.patch"
+        },
+        {
+            "Guid": "67daa4f4f2b62f54cb3ec56bdc85dea6",
+            "Filename": "HuntCallerArchetype.patch"
+        },
+        {
+            "Guid": "0e0ec42f43bd163478a36ea3e0c51f90",
+            "Filename": "CallOfTheWildBeastToggleSwitchBuff.patch"
+        },
+        {
+            "Guid": "80e0c9d9cbcdc2c49a8b59560e049d47",
+            "Filename": "CallOfTheWildBeastShapeIAbility.patch"
+        },
+        {
+            "Guid": "d928fdebd9958a746a15d01334305d19",
+            "Filename": "CallOfTheWildBeastShapeIIAbility.patch"
+        },
+        {
+            "Guid": "33f957216dfccc8458f8bb048ae74c71",
+            "Filename": "CallOfTheWildBeastShapeIIIAbility.patch"
+        },
+        {
+            "Guid": "cad5dd5157db3304c80399472bb48bdf",
+            "Filename": "InsightfulContemplationSongArea.patch"
+        },
+        {
+            "Guid": "9abde90461ef29743a5b7058c90c4ccf",
+            "Filename": "SongOfHeroicResolveArea.patch"
+        },
+        {
+            "Guid": "79504755f2b339e44ab417757ee7be7c",
+            "Filename": "SongOfBrokenChainsArea.patch"
+        },
+        {
+            "Guid": "7102be28b91529c4c96a181e3bc8e4cf",
+            "Filename": "SongOfDefianceArea.patch"
+        },
+        {
+            "Guid": "87e410da87176964093b6e237c299ffb",
+            "Filename": "SongOfCourageousDefenderArea.patch"
+        },
+        {
+            "Guid": "1e9d632ff09f4b3387467ceb827a6c01",
+            "Filename": "SongOfCourageousDefenderChoseCompanionAbility.patch"
+        },
+        {
+            "Guid": "f4300d92847d489ba394896a41a7ca1b",
+            "Filename": "SongOfCourageousDefenderCompanionBuff.patch"
         }
     ]
 }

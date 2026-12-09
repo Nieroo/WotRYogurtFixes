@@ -1,0 +1,26 @@
+{
+    "_#ArrayMergeSettings": "Merge",
+    "Components": [
+        {},
+        {},
+        {
+            "$type": "ebc9e186f0894144d9c1327dab36124a, AbilityAreaEffectBuff",
+            "m_Flags": 0,
+            "name": "$AbilityAreaEffectBuff$9cf95160-e3d7-465c-b5ce-d8fc0ad8b0fb",
+            "Condition": {
+                "Operation": "And",
+                "Conditions": [
+                    {
+                        "$type": "43f75bd73450e1f4aa1f6163f51956e3, ContextConditionCasterHasFact",
+                        "name": "$ContextConditionCasterHasFact$55cb2707-24c9-480e-99a2-ed5dc5393e95",
+                        "Not": false,
+                        "m_Fact": "!bp_49a72b24ad604be481ad73994e14a34b", // DiscordantVoice
+                    },
+                ],
+            },
+            "CheckConditionEveryRound": false,
+            "m_Buff": "!bp_f317be58d487409f9c0997519b44b1a8", // DiscordantVoiceBuff
+        },
+    ],
+    "m_TargetType": "Ally",
+}
