@@ -1764,6 +1764,82 @@
         {
             "Guid": "f4300d92847d489ba394896a41a7ca1b",
             "Filename": "SongOfCourageousDefenderCompanionBuff.patch"
+        },
+        {
+            "Guid": "3b649254066e4e2bab81c3fd2fbd2be7",
+            "Filename": "DLC3_BesmaraHolySymbolUsableItem.patch"
+        },
+        {
+            "Guid": "3b1bfc8fba824fa5ad0ce7cac2c23783",
+            "Filename": "DLC3_NahyndrianHolySignUsableItem.patch"
+        },
+        {
+            "Guid": "a01555c46b2a4473bd1d45ce415f96f7",
+            "Filename": "DLC5_MinorNightglassItem.patch"
+        },
+        {
+            "Guid": "7d470e46e61143ada87e8d4857bf0a4d",
+            "Filename": "DLC5_VoidShardUsableItem.patch"
+        },
+        {
+            "Guid": "edab1a1ee8654810aca64df16dd87aae",
+            "Filename": "DLC5_PearlOfPowerFirstLevelItem.patch"
+        },
+        {
+            "Guid": "15920d47a9e64669936e3c2030a6095d",
+            "Filename": "DLC5_PearlOfPowerFirstLevelDoubleItem.patch"
+        },
+        {
+            "Guid": "f548bd21606344f0963c0ae374946d39",
+            "Filename": "DLC5_PearlOfPowerSecondLevelItem.patch"
+        },
+        {
+            "Guid": "d390ae6685094218b1abd48919b73764",
+            "Filename": "DLC5_PearlOfPowerSecondLevelDoubleItem.patch"
+        },
+        {
+            "Guid": "d2d4b585db9f43698d183437f20bd8de",
+            "Filename": "DLC5_PearlOfPowerThirdLevelItem.patch"
+        },
+        {
+            "Guid": "7c861deccf5640f0a99bf0c034231465",
+            "Filename": "DLC5_PearlOfPowerThirdLevelDoubleItem.patch"
+        },
+        {
+            "Guid": "54cbc6480de54d49b277d2686a98b4fb",
+            "Filename": "DLC5_PearlOfPowerFourthLevelItem.patch"
+        },
+        {
+            "Guid": "2fe3c072b1054fbea6019c5b5db41403",
+            "Filename": "DLC5_PearlOfPowerFourthLevelDoubleItem.patch"
+        },
+        {
+            "Guid": "3f3aa97c9a1c46d5a8b3a3c22a5727db",
+            "Filename": "DLC5_PearlOfPowerFithLevelItem.patch"
+        },
+        {
+            "Guid": "2de5a759c20544a0abaf04576e9e49f7",
+            "Filename": "DLC5_PearlOfPowerFithLevelDoubleItem.patch"
+        },
+        {
+            "Guid": "8103f79802eb4ec59c373829ff5907a1",
+            "Filename": "DLC5_PearlOfPowerSixthLevelItem.patch"
+        },
+        {
+            "Guid": "6bc4f0bc278f48dd85821e3913ccffb5",
+            "Filename": "DLC5_PearlOfPowerSixthLevelDoubleItem.patch"
+        },
+        {
+            "Guid": "778b25032e7343ba856326bf7f3dfeab",
+            "Filename": "DLC5_PearlOfPowerSeventhLevelItem.patch"
+        },
+        {
+            "Guid": "d0552e5dd29d49568cebfb8fd2335486",
+            "Filename": "DLC5_PearlOfPowerEighthLevelItem.patch"
+        },
+        {
+            "Guid": "4e98e92f49024c529cb2afa01fc63b0e",
+            "Filename": "DLC5_PearlOfPowerNinthLevelItem.patch"
         }
     ]
 }

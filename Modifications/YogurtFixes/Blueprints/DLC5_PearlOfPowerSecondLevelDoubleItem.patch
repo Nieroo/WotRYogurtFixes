@@ -1,0 +1,11 @@
+{
+    "_#ArrayMergeSettings": "Union",
+    "Components": [
+        {
+            "$type": "4a655093b9c7444e80739d2043762032, CustomItemAbilityActionType",
+            "m_Flags": 0,
+            "name": "$CustomItemAbilityActionType$ec9aa943-6024-4635-837a-9f2944345ea2",
+            "m_ActionType": "Free",
+        },
+    ],
+}
